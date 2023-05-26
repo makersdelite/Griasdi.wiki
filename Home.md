@@ -1,6 +1,6 @@
 Welcome to the Griasdi wiki!
 
-As of 2023-05-25 a very simple MVVM framework has been implemented comprising an application main view and a app exit validation message box:
+As of 2023-05-25 a very simple MVVM framework has been implemented comprising an application main view and an app exit validation message box when a user accidentally clicks on [x]-button of view header area:
 
 ![image](https://github.com/makersdelite/Griasdi/assets/49730186/56a7a8f3-9790-4840-ae18-c74519184a3c)
 
