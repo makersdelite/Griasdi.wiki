@@ -540,3 +540,105 @@ As of 2023-05-26 a simple spike has been created so far demonstrating basic usag
             }
 ```
 ***
+
+**2023-05-26: Introducing multi line edit box view model by toggling the MultiLine property of underlying native TextBox Control**
+
+![griasdi_mvvm_ui_with_multi_line_edit_box_as_of_20230526_1710](https://github.com/makersdelite/Griasdi/assets/49730186/21cc6ba0-7358-44b5-b0d8-cd4ac9e446b8)
+
+MultiLineEditBoxViewModel like SingleLineEditBoxViewModel derives from EditBoxViewModel resp. encapsulated base class EditBoxNativeViewControl. Therefore a new method SetMultiline(bool value) has been introduced and some necessary methods SetTop, SetHeight, SetLeft, SetLeft to adjust the actual presentation on the underlying form depending on single or multiline appearance.
+
+```
+public partial class EditBoxNativeViewControl : EditNativeViewControlBase
+    {
+
+        #region event section
+        #region close
+        public event EventHandler<GriasdiEventArgs> ValueChanged;
+        public void OnValueChanged(GriasdiEventArgs e)
+        {
+            EventHandler<GriasdiEventArgs> handler = ValueChanged;
+            if (handler != null)
+            {
+                handler(this, e);
+            }
+        }
+        public void RaiseValueChangeEvent(EventArgs e)
+        {
+            var ea = new GriasdiViewEventArgs();
+            ea.Add("VALUE-CHANGED-EVENT-ARGS", e);
+            this.OnValueChanged(ea);
+        }
+        #endregion
+        #endregion
+
+        public EditBoxNativeViewControl()
+        {
+            InitializeComponent();
+        }
+
+        public override void Build()
+        {
+            this.RegisterEvents();
+        }
+
+        public override void RegisterEvents()
+        {
+            var tbx = this.TextBox;
+            if(tbx == null)
+            {
+                return;
+            }
+            tbx.TextChanged += Tbx_TextChanged;
+        }
+
+        #region event handler
+        private void Tbx_TextChanged(object sender, EventArgs e)
+        {
+            this.RaiseValueChangeEvent(e);
+        }
+        #endregion
+
+        public Control GetTextBox()
+        {
+            return this.TextBox;
+        }
+        public void SetValue(string value)
+        {
+            this.TextBox.Text = value;
+        }
+        public string GetValue()
+        {
+            return this.TextBox.Text;
+        }
+
+        public virtual void SetMultiline(bool value)
+        {
+            var tb = this.TextBox;
+            tb.Multiline = value;
+
+            tb.ScrollBars = ScrollBars.Vertical;
+            tb.AcceptsReturn = true;
+            tb.AcceptsTab = true;
+            tb.WordWrap = true;
+        }
+
+        public override void SetHeight(int value)
+        {
+            base.SetHeight(value);
+            this.TextBox.Height = value;
+        }
+        public override void SetTop(int value)
+        {
+            base.SetTop(value);
+            this.TextBox.Top = 0;
+        }
+
+        public override void SetWidth(int value)
+        {
+            base.SetWidth(value);
+            this.TextBox.Width = value;
+        }
+    }
+}
+
+```
