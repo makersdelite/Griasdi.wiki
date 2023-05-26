@@ -1,5 +1,7 @@
 Welcome to the Griasdi wiki!
 
+Guess I had a clown for breakfast the other day when it comes of thinking about the repo resp. application name. Griasdi - "Griass Di" - derives from "Grüsse Dich" literally a translation for "greet you" - and is derived from bavarian german tongue for "hello", "hi". Therefore I do strongly hope that everyone recognizes this repo project as an educational prototyping project. GriasdiWinFormApp and related stuff is not for production at all. It is more a nice playground for some experiments.
+
 As of 2023-05-25 a very simple MVVM framework has been implemented comprising an application main view and an app exit validation message box when a user accidentally clicks on [x]-button of view header area:
 
 ![image](https://github.com/makersdelite/Griasdi/assets/49730186/56a7a8f3-9790-4840-ae18-c74519184a3c)
