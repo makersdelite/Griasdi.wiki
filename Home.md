@@ -78,7 +78,7 @@ namespace Griasdi.Events
 
 ```
 
-**defining how to add native - or any EventArgs derived types within a event args dictionary for later use**
+**defining how to add native - or any EventArgs derived types - to an event args dictionary for later use**
 
 ```
 namespace Griasdi.Events
