@@ -357,22 +357,6 @@ namespace Griasdi.Mvvms.Views
 
 ```
 
-
-**NativeViewBase simply derives from Windows Form and - cosmetically - "replaces" the wording form with native view**
-
-```
-namespace Griasdi.Mvvms.Views.NativeViews
-{
-    public partial class NativeViewBase : Form
-    {
-        public NativeViewBase()
-        {
-            InitializeComponent();
-        }
-    }
-}
-```
-
 **this is the place where a distinct native windows form object meets the corresponding or "wrapping" MVVM View:**
 
 ```
@@ -398,20 +382,28 @@ namespace GriasdiWinFormApp.MVVMS.VIEWS
 **MainView itself derives from NativeViewBase**
 
 ```
-namespace GriasdiWinFormApp.MVVMS.VIEWS
+namespace GriasdiWinFormApp.MVVMS.VIEWS.NATIVEVIEWS
 {
-    public class GriasdiAppMainView:ViewBase
+    public partial class MainView : NativeViewBase
     {
-        public GriasdiAppMainView() 
+        public MainView()
         {
+            InitializeComponent();
         }
+    }
+}
+```
 
-        public override void Build()
+**NativeViewBase simply derives from Windows Form and - cosmetically - "replaces" the wording form with native view**
+
+```
+namespace Griasdi.Mvvms.Views.NativeViews
+{
+    public partial class NativeViewBase : Form
+    {
+        public NativeViewBase()
         {
-            var winView = new MainView();
-            winView.Text = "GriasdiAppMainView";
-            winView.WindowState = FormWindowState.Maximized;
-            this.SetView(winView);
+            InitializeComponent();
         }
     }
 }
