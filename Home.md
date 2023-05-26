@@ -290,6 +290,21 @@ namespace Griasdi.Mvvms.Views
 ```
 
 
+NativeViewBase simply derives from Windows Form and - cosmetically - "replaces" the wording form with native view
+
+```
+namespace Griasdi.Mvvms.Views.NativeViews
+{
+    public partial class NativeViewBase : Form
+    {
+        public NativeViewBase()
+        {
+            InitializeComponent();
+        }
+    }
+}
+```
+
 
 ***
 
