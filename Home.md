@@ -642,3 +642,4 @@ public partial class EditBoxNativeViewControl : EditNativeViewControlBase
 }
 
 ```
+ToDo: Refactoring of some methods e.g. SetLeft(int value) missing
