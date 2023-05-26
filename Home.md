@@ -545,7 +545,7 @@ As of 2023-05-26 a simple spike has been created so far demonstrating basic usag
 
 ![griasdi_mvvm_ui_with_multi_line_edit_box_as_of_20230526_1710](https://github.com/makersdelite/Griasdi/assets/49730186/21cc6ba0-7358-44b5-b0d8-cd4ac9e446b8)
 
-MultiLineEditBoxViewModel like SingleLineEditBoxViewModel derives from EditBoxViewModel resp. encapsulated base class EditBoxNativeViewControl. Therefore a new method SetMultiline(bool value) has been introduced and some necessary methods SetTop, SetHeight, SetLeft, SetLeft to adjust the actual presentation on the underlying form depending on single or multiline appearance.
+MultiLineEditBoxViewModel and SingleLineEditBoxViewModel derive from EditBoxViewModel resp. encapsulated base class EditBoxNativeViewControl. Therefore a new method SetMultiline(bool value) has been introduced and some necessary methods SetTop, SetHeight, SetLeft, SetLeft to adjust the actual presentation on the underlying form depending on single or multiline appearance.
 
 ```
 public partial class EditBoxNativeViewControl : EditNativeViewControlBase
