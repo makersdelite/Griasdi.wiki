@@ -643,3 +643,44 @@ public partial class EditBoxNativeViewControl : EditNativeViewControlBase
 
 ```
 ToDo: Refactoring of some methods e.g. SetLeft(int value) missing
+
+At the moment the corresponding base class NativeViewControlBase that simply derives from native Windows Forms UserControls defines the virtual stub methods looks like this:
+
+```
+namespace Griasdi.Mvvms.Views.NativeViews
+{
+    public partial class NativeViewControlBase : UserControl
+    {
+        public NativeViewControlBase()
+        {
+            InitializeComponent();
+        }
+
+        public virtual void Build()
+        {
+        }
+
+        public virtual void RegisterEvents()
+        {
+        }
+
+        public virtual void SetHeight(int value)
+        {
+            this.Height = value;
+        }
+        public virtual void SetWidth(int value)
+        {
+            this.Width = value;
+        }
+        public virtual void SetTop(int value) 
+        {
+            this.Top = value;
+        }
+        public virtual void SetLeft(int value) 
+        {
+            this.Left = value;
+        }
+    }
+}
+
+``` 
