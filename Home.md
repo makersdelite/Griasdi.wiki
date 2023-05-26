@@ -189,7 +189,7 @@ namespace Griasdi.Mvvms.ViewModels
 }
 ```
 
-ViewModelBase based view models store a corresponding view object of type ViewBase that - employing a kind of decorator pattern - itself stores a reference to a native Windows Form form object and connects to native events like FormClosing in an encapsulated manner.
+**ViewModelBase based view models store a corresponding view object of type ViewBase that - employing a kind of decorator pattern - itself stores a reference to a native Windows Form form object and connects to native events like FormClosing in an encapsulated manner.**
 
 ```
 namespace Griasdi.Mvvms.Views
@@ -290,7 +290,7 @@ namespace Griasdi.Mvvms.Views
 ```
 
 
-NativeViewBase simply derives from Windows Form and - cosmetically - "replaces" the wording form with native view
+**NativeViewBase simply derives from Windows Form and - cosmetically - "replaces" the wording form with native view**
 
 ```
 namespace Griasdi.Mvvms.Views.NativeViews
@@ -303,6 +303,86 @@ namespace Griasdi.Mvvms.Views.NativeViews
         }
     }
 }
+```
+
+**Finally GriasdiBase defines the common denominator for all subsequent custom classes. As a very base class it provides basic services like ability to store child items in a dictionary and some common virtual methods that can be overridden with specific implementatins by deriving custom classes e.g. Build() or RegisterEvents()**
+
+```
+namespace Griasdi.Commons
+{
+    public class GriasdiBase
+    {
+        #region properties
+        public string Uid { get; set; }
+        public string Name { get; set; }
+        public string Description { get; set; }
+        public GriasdiBase Parent { get; set; }
+        public Dictionary<string, GriasdiBase> Children { get; set; }
+        #endregion
+
+        public GriasdiBase()
+        {
+            this.Uid = StringHelper.GetGuid();
+        }
+
+        public virtual void RegisterEvents()
+        {
+        }
+
+        public virtual void Build()
+        {
+
+        }
+
+        public virtual void Add(GriasdiBase child)
+        {
+            if (child == null)
+            {
+                return;
+            }
+
+            if (this.Children == null)
+            {
+                this.Children = new Dictionary<string, GriasdiBase>();
+            }
+
+            child.Parent = this;
+            this.Children.Add(child.Uid, child);
+        }
+
+        public virtual void Add(string keyName, GriasdiBase child)
+        {
+            #region method exit strategy
+            if (keyName == null)
+            {
+                return;
+            }
+            if (keyName.Trim().Length == 0)
+            {
+                return;
+            }
+
+            if (child == null)
+            {
+                return;
+            }
+            #endregion
+
+            if (this.Children == null)
+            {
+                this.Children = new Dictionary<string, GriasdiBase>();
+            }
+            child.Parent = this;
+            var keyNameRefined = keyName.Trim().ToUpper();
+            this.Children.Add(keyNameRefined, child);
+        }
+        public virtual GriasdiBase Clone()
+        {
+            return null;
+        }
+    }
+}
+
 ```
 
 
