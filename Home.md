@@ -17,6 +17,42 @@ This is my conceptual idea of a MVVM based windows forms app, that does not refl
 
 By the way: When it comes to employ a kind of "wrapper" or "decorator" pattern that encapsulates a native windows forms object in custom abstracted objects like view resp. view model it is kind a weired to mimic a corresponding e.Cancel = true setting on form closing because custom ViewBase resp. ViewModelBase had no similiar Cancel concept at the first place. Because of this custom GriasdiViewEventArgs and GriasdiViewModelEventArgs classes that consist of a Cancel method derived from GriasdiEventArgs have been introduced. When ever a windows form closed or closing event fires up a custom but abstract GriasdiViewEventArg object will be created and populated with the native Windows forms event arguments e.g. FormClosingEventArgs that derives from CancelEventArgs. The custom GriasdiEventArgs then bubbles upwards to their consuming and corrsponding event handlers. So, if a user clicks on No-button of the decision message box "Do you really want to close the application ?" a simple Cancel() - method resp. the corresponding distinct implementation will be called: Cancel()-method of the custom view event args object and finally setting Cancel=true of the stored FormClosingEventArgs - object.   
 
+**event handler within GriasdiAppContext that tries to detect a triggered closing event of the application main view model that obviously is "connected" to the Windows Forms based MainView resp. Form spitting out FormClosingEventArgs.**
+
+```
+        public virtual void RegisterEvents()
+        {
+            Application.ApplicationExit += Application_ApplicationExit;
+            this.ViewModel.Closed += ViewModel_Closed;
+            this.ViewModel.Closing += ViewModel_Closing;
+        }
+
+        #region event handler
+        private void ViewModel_Closing(object sender, GriasdiEventArgs e)
+        {
+            //source: https://stackoverflow.com/questions/12409529/how-to-prevent-or-block-closing-a-winforms-window
+            var ea = e as GriasdiViewModelEventArgs;
+            if(ea == null)
+            {
+                return;
+            }
+            var window = MessageBox.Show("Do you really want to quit application ?", "Decision", MessageBoxButtons.YesNo);
+            if(window == DialogResult.No)
+            {
+                ea.Cancel();
+            }
+        }
+
+        private void ViewModel_Closed(object sender, GriasdiEventArgs e)
+        {
+            Application.Exit();
+        }
+        #endregion
+
+```
+
+
+
 ***
 
 As of 2023-05-26 a simple spike has been created so far demonstrating basic usage of Griasdi-MVVM Concept.
