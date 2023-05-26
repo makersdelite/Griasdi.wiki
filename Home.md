@@ -51,7 +51,32 @@ By the way: When it comes to employ a kind of "wrapper" or "decorator" pattern t
 
 ```
 
+**defining a very first custom EventArgs Class resp. object that is capable to temporarily store a native FormClosingEventArgs object**
 
+```
+namespace Griasdi.Events
+{
+    public class GriasdiViewModelEventArgs:GriasdiEventArgs
+    {
+        public GriasdiViewModelEventArgs() 
+        {
+        }
+        public virtual void Cancel()
+        {
+            foreach (var eventArg in this.EventArgsDictionary)
+            {
+                var viewEventArg = eventArg.Value as GriasdiViewEventArgs;
+                if(viewEventArg == null)
+                {
+                    continue;
+                }
+                viewEventArg.Cancel();
+            }
+        }
+    }
+}
+
+```
 
 ***
 
