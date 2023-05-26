@@ -12,5 +12,4 @@ this.Add(sleb1);
 var sleb2 = ViewModelFactory.Get("SINGLE-LINE-EDIT-BOX") as EditBoxViewModel;
 sleb2.SetValue("Hi");
 this.Add(sleb2);
-
 `
