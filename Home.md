@@ -41,6 +41,7 @@ namespace GriasdiWinFormApp
     }
 }
 ```
+Info: At the moment I explicitly do employ a Build()-method after instantiating a custom object and sometimes also perform() "something". So, guess I have to refactor these kind of stuff later on.
 
 **event handler within GriasdiAppContext that tries to detect a triggered closing event of the application main view model that obviously is "connected" to the Windows Forms based MainView resp. Form spitting out FormClosingEventArgs.**
 
