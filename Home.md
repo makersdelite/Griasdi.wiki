@@ -46,6 +46,17 @@ Info: At the moment I explicitly do employ a Build()-method after instantiating 
 **event handler within GriasdiAppContext that tries to detect a triggered closing event of the application main view model that obviously is "connected" to the Windows Forms based MainView resp. Form spitting out FormClosingEventArgs.**
 
 ```
+        namespace GriasdiWinFormApp
+{
+    //source: https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms.applicationcontext?view=windowsdesktop-7.0
+    public class GriasdiAppContext: ApplicationContext
+    {
+        public ViewViewModelBase ViewModel { get; set; }
+
+        public GriasdiAppContext()
+        {
+        }
+
         public virtual void RegisterEvents()
         {
             Application.ApplicationExit += Application_ApplicationExit;
@@ -74,6 +85,35 @@ Info: At the moment I explicitly do employ a Build()-method after instantiating 
             Application.Exit();
         }
         #endregion
+
+        public virtual void Build()
+        {
+            
+
+            var vm = new GriasdiAppMainViewModel();
+            vm.Build();
+            this.ViewModel = vm;
+
+            this.RegisterEvents();
+        }
+
+        #region event handler
+        private void Application_ApplicationExit(object sender, EventArgs e)
+        {
+            //tbd
+        }
+        #endregion
+
+        public void Perform()
+        {
+            if(this.ViewModel == null)
+            {
+                return;
+            }
+            this.ViewModel.Show();
+        }
+    }
+}
 
 ```
 
