@@ -644,7 +644,26 @@ public partial class EditBoxNativeViewControl : EditNativeViewControlBase
 ```
 ToDo: Refactoring of some methods e.g. SetLeft(int value) missing
 
-At the moment the corresponding base class NativeViewControlBase that simply derives from native Windows Forms UserControls defines the virtual stub methods looks like this:
+**A "specialized" native View Class that derives from EditBoxNativeViewControl simply calls the forementioned SetMultiline() method:**
+
+namespace Griasdi.Mvvms.Views.NativeViews.EditViewControls
+{
+    public partial class MultiLineEditBoxNativeViewControl : EditBoxNativeViewControl
+    {
+        public MultiLineEditBoxNativeViewControl()
+        {
+            InitializeComponent();
+        }
+
+        public override void Build()
+        {
+            base.SetMultiline(true);
+        }
+    }
+}
+
+
+At the moment the corresponding base class EditNativeViewControlBase resp. NativeViewControlBase that simply derives from native Windows Forms UserControls defines the virtual stub methods looks like this:
 
 ```
 namespace Griasdi.Mvvms.Views.NativeViews
