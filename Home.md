@@ -17,6 +17,31 @@ This is my conceptual idea of a MVVM based windows forms app, that does not refl
 
 By the way: When it comes to employ a kind of "wrapper" or "decorator" pattern that encapsulates a native windows forms object in custom abstracted objects like view resp. view model it is kind a weired to mimic a corresponding e.Cancel = true setting on form closing because custom ViewBase resp. ViewModelBase had no similiar Cancel concept at the first place. Because of this custom GriasdiViewEventArgs and GriasdiViewModelEventArgs classes that consist of a Cancel method derived from GriasdiEventArgs have been introduced. When ever a windows form closed or closing event fires up a custom but abstract GriasdiViewEventArg object will be created and populated with the native Windows forms event arguments e.g. FormClosingEventArgs that derives from CancelEventArgs. The custom GriasdiEventArgs then bubbles upwards to their consuming and corrsponding event handlers. So, if a user clicks on No-button of the decision message box "Do you really want to close the application ?" a simple Cancel() - method resp. the corresponding distinct implementation will be called: Cancel()-method of the custom view event args object and finally setting Cancel=true of the stored FormClosingEventArgs - object.   
 
+**Griasdi-MVVM avoids Windows Forms references at first place at all costs. Therefore the characteristic program.cs file rather "runs" an AppContext than a Form object.**
+
+```
+namespace GriasdiWinFormApp
+{
+    internal static class Program
+    {
+        /// <summary>
+        /// The main entry point for the application.
+        /// </summary>
+        [STAThread]
+        static void Main()
+        {
+            Application.EnableVisualStyles();
+            Application.SetCompatibleTextRenderingDefault(false);
+            var appContext = new GriasdiAppContext();
+            appContext.Build();
+            appContext.Perform();
+            Application.Run(appContext);
+           
+        }
+    }
+}
+```
+
 **event handler within GriasdiAppContext that tries to detect a triggered closing event of the application main view model that obviously is "connected" to the Windows Forms based MainView resp. Form spitting out FormClosingEventArgs.**
 
 ```
