@@ -1,6 +1,10 @@
 Welcome to the Griasdi wiki!
 
-As of today 2023-05-26 a simple spike has been created so far demonstrating basic usage of Griasdi-MVVM Concept.
+As of 2023-05-25 a very simple MVVM framework comprising an application main view and a app exit validation message box:
+
+![image](https://github.com/makersdelite/Griasdi/assets/49730186/56a7a8f3-9790-4840-ae18-c74519184a3c)
+
+As of 2023-05-26 a simple spike has been created so far demonstrating basic usage of Griasdi-MVVM Concept.
 
 
 ![griasdi_mvvm_ui_as_of_20230526_1313](https://github.com/makersdelite/Griasdi/assets/49730186/99c8413b-eacd-4d24-95ac-b7bfce9c5d6a)
