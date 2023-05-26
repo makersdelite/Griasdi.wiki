@@ -78,6 +78,32 @@ namespace Griasdi.Events
 
 ```
 
+**defining how to add native - or any EventArgs derived types within a event args dictionary for later use**
+
+```
+namespace Griasdi.Events
+{
+    public class GriasdiEventArgs:EventArgs
+    {
+        public Dictionary<string,EventArgs> EventArgsDictionary { get; set; }
+
+        public GriasdiEventArgs() 
+        {
+        }
+
+        public void Add(string key,EventArgs e)
+        {
+            if(this.EventArgsDictionary==null)
+            {
+                this.EventArgsDictionary=new Dictionary<string,EventArgs>();
+            }
+            this.EventArgsDictionary.Add(key, e);
+        }
+
+    }
+}
+```
+
 ***
 
 As of 2023-05-26 a simple spike has been created so far demonstrating basic usage of Griasdi-MVVM Concept.
