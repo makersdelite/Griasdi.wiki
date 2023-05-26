@@ -373,6 +373,50 @@ namespace Griasdi.Mvvms.Views.NativeViews
 }
 ```
 
+**this is the place where a distinct native windows form object meets the corresponding or "wrapping" MVVM View:**
+
+```
+namespace GriasdiWinFormApp.MVVMS.VIEWS
+{
+    public class GriasdiAppMainView:ViewBase
+    {
+        public GriasdiAppMainView() 
+        {
+        }
+
+        public override void Build()
+        {
+            var winView = new MainView();
+            winView.Text = "GriasdiAppMainView";
+            winView.WindowState = FormWindowState.Maximized;
+            this.SetView(winView);
+        }
+    }
+}
+```
+
+**MainView itself derives from NativeViewBase**
+
+```
+namespace GriasdiWinFormApp.MVVMS.VIEWS
+{
+    public class GriasdiAppMainView:ViewBase
+    {
+        public GriasdiAppMainView() 
+        {
+        }
+
+        public override void Build()
+        {
+            var winView = new MainView();
+            winView.Text = "GriasdiAppMainView";
+            winView.WindowState = FormWindowState.Maximized;
+            this.SetView(winView);
+        }
+    }
+}
+```
+
 **Finally GriasdiBase defines the common denominator for all subsequent custom classes. As a very base class it provides basic services like ability to store child items in a dictionary and some common virtual methods that can be overridden with specific implementatins by deriving custom classes e.g. Build() or RegisterEvents()**
 
 ```
