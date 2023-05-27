@@ -2,9 +2,57 @@ Welcome to the Griasdi wiki!
 
 Guess I had a clown for breakfast the other day when it comes of thinking about the repo resp. application name. Griasdi - "Griass Di" - derives from "Grüsse Dich" literally a translation for "greet you" - and is derived from bavarian german tongue for "hello", "hi". Therefore I do strongly hope that everyone recognizes this repo project as an educational prototyping project. GriasdiWinFormApp and related stuff is not for production at all. It is more a nice playground for some experiments. By the way: Visual Studio 2022 community edition has been used to create the app at the first place and push the stuff towards github. Believe it or not: I do have no clue at all how version control of a software project works, and software engineering or development either. This is all private and non-commercial. All used brand names are the property of the respective brand owners.
 
+**As of 2023-05-27 still playing around with some small refactory approaches regarding ViewModelFactory**
+
+![griasdi_mvvm_ui_with_multi_line_edit_box_as_of_20230527_1321](https://github.com/makersdelite/Griasdi/assets/49730186/9261c6c7-31a9-48a2-835a-4d4d69b43c4d)
+
+To further hide complexity from an implementer one could provide "in-line" Add - Methods that are obviously available on demand like this approach:
+
+```
+ var sleb4 = this.AddSingleLineEditBox("GREETING-GREEK-EDIT-BOX", "yasou");
+ var sleb5 = this.AddMultiLineEditBox("GREETING-GREEK-INFO-EDIT-BOX", "yasou or short ya! is the greek way to say 'hi'");
+
+ var sb6 = this.AddButton("EDIT-BUTTON", "Edit");
+ sb6.ViewModelClicked += ButtonViewModelClicked;
+
+```
+  
+
+```
+ public EditBoxViewModel AddSingleLineEditBox(string name, string caption)
+        {
+            EditBoxViewModel retVal = null;
+            var vm = ViewModelFactory.GetSingleLineEditBox(name, caption);
+            this.Add(vm);
+            retVal = vm;
+            return retVal;
+        }
+        public EditBoxViewModel AddMultiLineEditBox(string name, string caption)
+        {
+            EditBoxViewModel retVal = null;
+            var vm = ViewModelFactory.GetMultiLineEditBox(name, caption);
+            this.Add(vm);
+            retVal = vm;
+            return retVal;
+        }
+
+
+        public ButtonViewModel AddButton(string name, string caption)
+        {
+            ButtonViewModel retVal = null;
+            var vm = ViewModelFactory.GetButton(name, caption);
+            this.Add(vm);
+            retVal = vm;
+            return retVal;
+        }
+```
+
+
+
 **As of 2023-05-27 playing around with some small refactory approaches regarding ViewModelFactory**
 
 At the moment - a bit annoying - there is still to much to know. Especially the distinct hard wired event handling looks not generic at all. It does work but looks a bit ugly especially when it comes to a bunch of switch cases for save, new, cancel, edit, print, settings, etc. Additionally an implementer has to know that view models like button or edit boxes have to be added to a view model dictionary.
+
 
 ```
             var sb4 = ViewModelFactory.GetButton("New");
