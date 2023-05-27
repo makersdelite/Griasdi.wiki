@@ -8,7 +8,12 @@ Basically and at a first glance the current implementation approaches of Griasdi
 
 At least two main aspects are annoying at the moment:
 
-1. "Dumb" adding any Control to the Ui without any useful structuring
+1. "Dumb" adding any Control to the Ui without any useful structuring 
+
+1.1 e.g. aggregating all CRUD - Buttons (CRUD = **C**reate **R**ead **U**pdate **D**elete) into a CRUDBar that manages all CRUD related visualization stuff e.g. enabling and disabling Buttons regarding current state. For example disabling all buttons except the Cancel - button when async saving a record to the storage system.
+
+1.2 e.g. aggregating all related field within an appropriate 'info part' - view model for example expressed or rendered as a native Windows Forms Panel or tab page of a tab control.
+
 2. The current distinct or discrete event handling when a user clicks on a Windows Forms Button the event is abstracted away upstream but still too specific. Should a ViewModel propagate discrete events like ViewModelClicked at all ? Or would it be more appropriate to do a further abstraction and simply provide some sort of 'notification' like in the 'official' MVVM pattern when ['property change notification' (ext.)](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/data/how-to-implement-property-change-notification?view=netframeworkdesktop-4.8) comes into play.
 
 **As of 2023-05-27 still playing around with some small refactory approaches regarding ViewModelFactory**
