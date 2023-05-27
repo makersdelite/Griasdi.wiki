@@ -18,6 +18,28 @@ At least two main aspects are annoying at the moment:
 
 _A simple wireframe drawn with Pixel based Microsoft Paint showing basic concepts_
 
+
+According to the already implemented MVVM 'architecture' a generic approach e.g. AddPanel(name, caption) basically should do the trick:
+
+```
+var infoPanel0 = this.AddPanel("INFO-PANEL-0","Translation phrases:");
+infoPanel0.AddSingleLineButton("Griasdi");
+infoPanel0.AddSingleLineButton("Hi");
+
+...
+
+var crudBar = this.AddPanel("CRUD-BAR","");
+crudBar.AddButton("Save");
+crudBar.AddButton("Edit");
+
+```
+From a bird's view perspective an Microsoft Access Form or Word page like "Header-Detail-Footer" - layout pattern would be a generic approach to basically structure MVVM Views resp. ViewModels:
+
+![griasdi_mvvm_ui_wireframe_aggregation_of_related_viewmodels_controls_footer_header_detail_as_of_20230527_1537](https://github.com/makersdelite/Griasdi/assets/49730186/a5286856-6911-4c22-8223-3fe6c70e5af9)
+
+From an implementation standpoint this is basically part of the existing base class GriasdiBase because there is already a kind of 'directed graph' with parent-children - data structure - available, therefore a recursive structure as well.
+
+
 2. The current distinct or discrete event handling when a user clicks on a Windows Forms Button the event is abstracted away upstream but still too specific. Should a ViewModel propagate discrete events like ViewModelClicked at all ? Or would it be more appropriate to do a further abstraction and simply provide some sort of 'notification' like in the 'official' MVVM pattern when ['property change notification' (ext.)](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/data/how-to-implement-property-change-notification?view=netframeworkdesktop-4.8) comes into play.
 
 **As of 2023-05-27 still playing around with some small refactory approaches regarding ViewModelFactory**
