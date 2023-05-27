@@ -2,17 +2,7 @@ Welcome to the Griasdi wiki!
 
 Guess I had a clown for breakfast the other day when it comes of thinking about the repo resp. application name. Griasdi - "Griass Di" - derives from "Grüsse Dich" literally a translation for "greet you" - and is derived from bavarian german tongue for "hello", "hi". Therefore I do strongly hope that everyone recognizes this repo project as an educational prototyping project. GriasdiWinFormApp and related stuff is not for production at all. It is more a nice playground for some experiments. By the way: Visual Studio 2022 community edition has been used to create the app at the first place and push the stuff towards github. Believe it or not: I do have no clue at all how version control of a software project works, and software engineering or development either. This is all private and non-commercial. All used brand names are the property of the respective brand owners.
 
-
 **As of 2023-05-27 Conceptual: How about implementing large scale apps with Griasdi-MVVM ?**
-
-
-From a bird's view perspective an Microsoft Access Form or Word page like "Header-Detail-Footer" - layout pattern would be a generic approach to basically structure MVVM Views resp. ViewModels:
-
-![griasdi_mvvm_ui_wireframe_aggregation_of_related_viewmodels_controls_footer_header_detail_as_of_20230527_1537](https://github.com/makersdelite/Griasdi/assets/49730186/a5286856-6911-4c22-8223-3fe6c70e5af9)
-
-From an implementation standpoint this is basically part of the existing base class GriasdiBase because there is already a kind of 'directed graph' with parent-children - data structure - available, therefore a recursive structure as well.
-
-![griasdi_mvvm_ui_wireframe_aggregation_of_related_viewmodels_controls_footer_header_detail_directed_graph_as_of_20230527_1537](https://github.com/makersdelite/Griasdi/assets/49730186/3f138e18-0270-4841-a087-3db3c61a43af)
 
 At this point one have to think about large scale apps that should be implementable using Griasdi-MVVM concept form a scalability perspective. Main question so far: "How could be an "injecting" of any arbitrary business or system app - that needs a scalable ui experience - applied to Griasdi-MVVM ?" like this abstract overview illustrates:
 
@@ -26,6 +16,15 @@ At this point one have to think about large scale apps that should be implementa
 - Adding / changing / deleting new apps/ modules / fields 
 - etc.
 
+**As of 2023-05-27 Conceptual: How about implementing a more structured header-detail-footer layout withd Griasdi-MVVM ?**
+
+From a bird's view perspective an Microsoft Access Form or Word page like "Header-Detail-Footer" - layout pattern would be a generic approach to basically structure MVVM Views resp. ViewModels:
+
+![griasdi_mvvm_ui_wireframe_aggregation_of_related_viewmodels_controls_footer_header_detail_as_of_20230527_1537](https://github.com/makersdelite/Griasdi/assets/49730186/a5286856-6911-4c22-8223-3fe6c70e5af9)
+
+From an implementation standpoint this is basically part of the existing base class GriasdiBase because there is already a kind of 'directed graph' with parent-children - data structure - available, therefore a recursive structure as well.
+
+![griasdi_mvvm_ui_wireframe_aggregation_of_related_viewmodels_controls_footer_header_detail_directed_graph_as_of_20230527_1537](https://github.com/makersdelite/Griasdi/assets/49730186/3f138e18-0270-4841-a087-3db3c61a43af)
 
 
 **As of 2023-05-27 to me further efforts regarding architecture and abstraction seem to be appropriate**
