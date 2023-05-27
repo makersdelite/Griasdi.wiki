@@ -25,7 +25,7 @@ At this point one have to think about large scale apps that should be implementa
 
 **As of 2023-05-27 Conceptual: How about implementing a more structured header-detail-footer layout withd Griasdi-MVVM ?**
 
-From a bird's view perspective an Microsoft Access Form or Word page like "Header-Detail-Footer" - layout pattern would be a generic approach to basically structure MVVM Views resp. ViewModels:
+From a bird's view perspective a Microsoft Access Form or Word page like "Header-Detail-Footer" - layout pattern would be a generic approach to basically structure MVVM Views resp. ViewModels:
 
 ![griasdi_mvvm_ui_wireframe_aggregation_of_related_viewmodels_controls_footer_header_detail_as_of_20230527_1537](https://github.com/makersdelite/Griasdi/assets/49730186/a5286856-6911-4c22-8223-3fe6c70e5af9)
 
