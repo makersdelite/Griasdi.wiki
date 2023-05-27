@@ -48,7 +48,7 @@ namespace Griasdi.Mvvms.ViewModels.Factories
 }
 ```
 
-Using this hand made factory implementation within the consuming code is dead simple:
+Using this hand made factory implementation within the consuming code basically is straight forward:
 
 ```
             var sb2 = ViewModelFactory.Get("STANDARD-BUTTON") as ButtonViewModel;
@@ -58,6 +58,16 @@ Using this hand made factory implementation within the consuming code is dead si
             #endregion
 ```
 
+However a human implementer - therefore no automatic ui builder engine - must still know to much: specific lookup key e.g. "STANDARD-BUTTON" and several properties and methods to set appropriately e.g. name, caption and call back method when a button has been clicked by a user later on. Therefore some simplification could be a good move employing a kind of refactoring like this conceptual idea:
+
+```
+var sb2 = ViewModelFactory.GetButtonDefault("Settings", PleaseCallThisMethodwhenClickedByUser);
+```
+or a more generic approach:
+
+```
+var sb2 = GriasdiHelper.GetButton("Settings",PleaseCallThisMethodwhenClickedByUser)
+```
 
 
 **As of 2023-05-25 a very simple MVVM framework has been implemented comprising an application main view and an app exit validation message box when a user accidentally clicks on [x]-button of view header area:**
