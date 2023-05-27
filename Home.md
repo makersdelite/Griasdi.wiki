@@ -33,6 +33,44 @@ From an implementation standpoint this is basically part of the existing base cl
 
 ![griasdi_mvvm_ui_wireframe_aggregation_of_related_viewmodels_controls_footer_header_detail_directed_graph_as_of_20230527_1537](https://github.com/makersdelite/Griasdi/assets/49730186/3f138e18-0270-4841-a087-3db3c61a43af)
 
+This simple method in base class GriasdiBase already - basically - does the trick for later recursive resp. directed graph structures:
+
+```
+ public virtual void Add(string keyName, GriasdiBase child)
+        {
+            #region method exit strategy
+            if (keyName == null)
+            {
+                return;
+            }
+            if (keyName.Trim().Length == 0)
+            {
+                return;
+            }
+            if (child == null)
+            {
+                return;
+            }
+            #endregion
+            if (this.Children == null)
+            {
+                this.Children = new Dictionary<string, GriasdiBase>();
+            }
+            child.Parent = this;
+            var keyNameRefined = keyName.Trim().ToUpper();
+            #region default settings for name 
+            if (child.Name == null)
+            {
+                child.Name = keyNameRefined;
+            }
+            if (child.Name != null && child.Name.Trim().Length == 0)
+            {
+                child.Name = keyNameRefined;
+            }
+            #endregion
+            this.Children.Add(keyNameRefined, child);
+        }
+```
 
 ***
 
