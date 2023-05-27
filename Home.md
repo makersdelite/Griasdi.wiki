@@ -6,6 +6,9 @@ Guess I had a clown for breakfast the other day when it comes of thinking about 
 
 ![griasdi_mvvm_ui_with_button_vm_as_of_20230527_0858](https://github.com/makersdelite/Griasdi/assets/49730186/e4765b83-b685-4a91-bdf3-aec01176f57b)
 
+A very simple - hard wired - factory provides ready-to-go objects freshly created based on their distinct blueprints resp. class definitions. I'm sure this isn't IoC (= Inversion of Control) at all but a nice try not to create instances always using the 'new' keyword. Anyways, the consuming code does not know - and has not to know - any implementation details, but only has to know which distinct key name has to be provided to the ViewModelFactory.Get(keyName) method. ViewModelFactory itself is implemented as a so called static class. Therefore only on single object of this type does reside in memory. It seems to be a [common (ext.)](https://stackoverflow.com/questions/16394724/factory-pattern-in-c-sharp) practice to do so. 
+
+
 **As of 2023-05-25 a very simple MVVM framework has been implemented comprising an application main view and an app exit validation message box when a user accidentally clicks on [x]-button of view header area:**
 
 ![image](https://github.com/makersdelite/Griasdi/assets/49730186/56a7a8f3-9790-4840-ae18-c74519184a3c)
