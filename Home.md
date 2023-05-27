@@ -39,6 +39,8 @@ From a bird's view perspective an Microsoft Access Form or Word page like "Heade
 
 From an implementation standpoint this is basically part of the existing base class GriasdiBase because there is already a kind of 'directed graph' with parent-children - data structure - available, therefore a recursive structure as well.
 
+![griasdi_mvvm_ui_wireframe_aggregation_of_related_viewmodels_controls_footer_header_detail_directed_graph_as_of_20230527_1537](https://github.com/makersdelite/Griasdi/assets/49730186/3f138e18-0270-4841-a087-3db3c61a43af)
+
 
 2. The current distinct or discrete event handling when a user clicks on a Windows Forms Button the event is abstracted away upstream but still too specific. Should a ViewModel propagate discrete events like ViewModelClicked at all ? Or would it be more appropriate to do a further abstraction and simply provide some sort of 'notification' like in the 'official' MVVM pattern when ['property change notification' (ext.)](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/data/how-to-implement-property-change-notification?view=netframeworkdesktop-4.8) comes into play.
 
