@@ -76,7 +76,7 @@ To visualize this generic "power" a completely different picture could help to g
 
 ![SKETCH_CIRCLE_RING_INSET_SOLITAIRE_STRUCTURE_V000A](https://github.com/makersdelite/Griasdi/assets/49730186/70651597-f44f-48a2-a62a-24c3b764822c)
 
-Finally any desired composite object structure can be defined and added to a directed graph - implemented as a .NET dictionary of type ```Dictionary<string, GriasdiBase>``` - if all components or objects are derived from GriasdiBase. By the way: The decision rather to go for a dictionary than a List of type GriasdiBase e.g. ```List<GriasdiBase>``` is because of a massive performance boost. Fetching a single item or object from a dictionary by its key is way faster than loop through all items until one will find the desired item. However, this is my humble opinion. 
+Finally any desired composite object structure can be defined and added to a directed graph - implemented as a .NET dictionary of type ```Dictionary<string, GriasdiBase>``` - if all components or objects are derived from GriasdiBase. Regarding the vizualization one can interpret the platform where the buildings reside on as the dictionary and each building as a special blueprint or class composition of type GriasdiBase. By the way: The decision rather to go for a dictionary than a List of type GriasdiBase e.g. ```List<GriasdiBase>``` is because of a massive performance boost. Fetching a single item or object from a dictionary by its key is way faster than loop through all items until one will find the desired item. However, this is my humble opinion. 
 
 ![griasdi_mvvm_vizualization_of_directed_graph_power_of_griasdibase_parent_children](https://github.com/makersdelite/Griasdi/assets/49730186/b4b67c27-f42c-41e8-9e0e-5afcbe225803)
 
