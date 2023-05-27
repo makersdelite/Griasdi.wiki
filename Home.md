@@ -82,7 +82,7 @@ Finally any desired composite object structure can be defined and added to a dir
 
 So, if one wants to store the characterstic elements of a mainstation e.g. the clock of the main station or the building itself with its elements as long the condition "mainstation is derived from GriasdiBase" or "main station clock is derived from GriasdiBase" is met these objects e.g GriasdiMainstation, GriasdiMainstationClock could be added to the directed Graph of type GriasdiBase.
 
-Info: Keep in mind only the corresponding data structure not the vizualization itself. For vizualization one will employ an appropriate rendering 3D or 2D rendering engine that is capable to perform CAD drawings based on matrix calculations. Forementioned drawings are manually created using [SketchUp (ext.)](https://www.sketchup.com//). 
+Info: Keep in mind only the corresponding data structure not the vizualization itself. For vizualization one will employ an appropriate rendering 3D or 2D rendering engine that is capable to perform CAD drawings based on matrix calculations. Forementioned drawings are [manually (ext.)](https://app.sketchup.com/share/tc/northAmerica/AicEiOlFdpw?stoken=N2W5nJX-ewq__ZjKdU8hpLqLjs3RnIKgel6eclA8h7PCpHPi4uKcOSU2CwMeDE87&source=web) created using [SketchUp (ext.)](https://www.sketchup.com//). 
 
 ***
 
