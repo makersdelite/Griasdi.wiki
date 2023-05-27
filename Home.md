@@ -2,6 +2,32 @@ Welcome to the Griasdi wiki!
 
 Guess I had a clown for breakfast the other day when it comes of thinking about the repo resp. application name. Griasdi - "Griass Di" - derives from "Grüsse Dich" literally a translation for "greet you" - and is derived from bavarian german tongue for "hello", "hi". Therefore I do strongly hope that everyone recognizes this repo project as an educational prototyping project. GriasdiWinFormApp and related stuff is not for production at all. It is more a nice playground for some experiments. By the way: Visual Studio 2022 community edition has been used to create the app at the first place and push the stuff towards github. Believe it or not: I do have no clue at all how version control of a software project works, and software engineering or development either. This is all private and non-commercial. All used brand names are the property of the respective brand owners.
 
+
+**As of 2023-05-27 Conceptual: How about implementing large scale apps with Griasdi-MVVM ? **
+
+
+From a bird's view perspective an Microsoft Access Form or Word page like "Header-Detail-Footer" - layout pattern would be a generic approach to basically structure MVVM Views resp. ViewModels:
+
+![griasdi_mvvm_ui_wireframe_aggregation_of_related_viewmodels_controls_footer_header_detail_as_of_20230527_1537](https://github.com/makersdelite/Griasdi/assets/49730186/a5286856-6911-4c22-8223-3fe6c70e5af9)
+
+From an implementation standpoint this is basically part of the existing base class GriasdiBase because there is already a kind of 'directed graph' with parent-children - data structure - available, therefore a recursive structure as well.
+
+![griasdi_mvvm_ui_wireframe_aggregation_of_related_viewmodels_controls_footer_header_detail_directed_graph_as_of_20230527_1537](https://github.com/makersdelite/Griasdi/assets/49730186/3f138e18-0270-4841-a087-3db3c61a43af)
+
+At this point one have to think about large scale apps that should be implementable using Griasdi-MVVM concept form a scalability perspective. Main question so far: "How could be an "injecting" of any arbitrary business or system app - that needs a scalable ui experience - applied to Griasdi-MVVM ?" like this abstract overview illustrates:
+
+![griasdi_mvvm_ui_wireframe_aggregation_of_related_viewmodels_apps_modules_submodules_directed_graph_as_of_20230527_1605](https://github.com/makersdelite/Griasdi/assets/49730186/2fc0a27a-5ec8-451c-a9c4-81b3465a5ea3)
+
+**Questions to be asked / answered:**
+
+- Overall notification system ?
+- Data storage ?
+- Automatic IsDirty-Check regarding "There are changes. Do you want to save all changes now ?" when user wants to quit application
+- Adding / changing / deleting new apps/ modules / fields 
+- etc.
+
+
+
 **As of 2023-05-27 to me further efforts regarding architecture and abstraction seem to be appropriate**
 
 Basically and at a first glance the current implementation approaches of Griasdi-MVVM Concept is looking good: There are no more direct Windows Forms references on the scene and adding an EditBox to the UI (=User Interface) is basically dead simple: this.AddButton(name, caption) e.g. this.AddButton("CMD-SHOW-ME-THE-MAGIC", "Show Me The Magic") simply "renders" a Button on the screen resp. actually adds a Windows Forms Button Control to the controls collection of the native "MainView" form. Anyways, an implementer does not need to know anymore how to do this natively using Windows Forms. This specific domain know-how is encapsulated and therefore hidden from the human implementer. 
@@ -33,26 +59,6 @@ crudBar.AddButton("Save");
 crudBar.AddButton("Edit");
 
 ```
-From a bird's view perspective an Microsoft Access Form or Word page like "Header-Detail-Footer" - layout pattern would be a generic approach to basically structure MVVM Views resp. ViewModels:
-
-![griasdi_mvvm_ui_wireframe_aggregation_of_related_viewmodels_controls_footer_header_detail_as_of_20230527_1537](https://github.com/makersdelite/Griasdi/assets/49730186/a5286856-6911-4c22-8223-3fe6c70e5af9)
-
-From an implementation standpoint this is basically part of the existing base class GriasdiBase because there is already a kind of 'directed graph' with parent-children - data structure - available, therefore a recursive structure as well.
-
-![griasdi_mvvm_ui_wireframe_aggregation_of_related_viewmodels_controls_footer_header_detail_directed_graph_as_of_20230527_1537](https://github.com/makersdelite/Griasdi/assets/49730186/3f138e18-0270-4841-a087-3db3c61a43af)
-
-At this point one have to think about large scale apps that should be implementable using Griasdi-MVVM concept form a scalability perspective. Main question so far: "How could be an "injecting" of any arbitrary business or system app - that needs a scalable ui experience - applied to Griasdi-MVVM ?" like this abstract overview illustrates:
-
-![griasdi_mvvm_ui_wireframe_aggregation_of_related_viewmodels_apps_modules_submodules_directed_graph_as_of_20230527_1605](https://github.com/makersdelite/Griasdi/assets/49730186/2fc0a27a-5ec8-451c-a9c4-81b3465a5ea3)
-
-**Questions to be asked / answered:**
-
-- Overall notification system ?
-- Data storage ?
-- Automatic IsDirty-Check regarding "There are changes. Do you want to save all changes now ?" when user wants to quit application
-- Adding / changing / deleting new apps/ modules / fields 
-- etc.
-
 
 
 2. The current distinct or discrete event handling when a user clicks on a Windows Forms Button the event is abstracted away upstream but still too specific. Should a ViewModel propagate discrete events like ViewModelClicked at all ? Or would it be more appropriate to do a further abstraction and simply provide some sort of 'notification' like in the 'official' MVVM pattern when ['property change notification' (ext.)](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/data/how-to-implement-property-change-notification?view=netframeworkdesktop-4.8) comes into play.
@@ -72,7 +78,6 @@ To further hide complexity from an implementer one could provide "in-line" Add -
 
 ```
   
-
 ```
  public EditBoxViewModel AddSingleLineEditBox(string name, string caption)
         {
