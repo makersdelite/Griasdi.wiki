@@ -2,6 +2,11 @@ Welcome to the Griasdi wiki!
 
 Guess I had a clown for breakfast the other day when it comes of thinking about the repo resp. application name. Griasdi - "Griass Di" - derives from "Grüsse Dich" literally a translation for "greet you" - and is derived from bavarian german tongue for "hello", "hi". Therefore I do strongly hope that everyone recognizes this repo project as an educational prototyping project. GriasdiWinFormApp and related stuff is not for production at all. It is more a nice playground for some experiments. By the way: Visual Studio 2022 community edition has been used to create the app at the first place and push the stuff towards github. Believe it or not: I do have no clue at all how version control of a software project works, and software engineering or development either. This is all private and non-commercial. All used brand names are the property of the respective brand owners.
 
+**As of 2023-05-27 to me further efforts regarding architecture and abstraction seem to be appropriate**
+
+Basically and at a first glance the current implementation approaches of Griasdi-MVVM Concept is looking good: There are no more direct Windows Forms references on the scene and adding an EditBox to the UI (=User Interface) is basically dead simple: this.AddButton(name, caption) e.g. this.AddButton("CMD-SHOW-ME-THE-MAGIC", "Show Me The Magic") simply "renders" a Button on the screen resp. actually adds a Windows Forms Button Control to the controls collection of the native "MainView" form. Anyways, an implementer does not need to know anymore how to do this natively using Windows Forms. This specific domain know-how is encapsulated and therefore hidden from the human implementer. 
+
+
 **As of 2023-05-27 still playing around with some small refactory approaches regarding ViewModelFactory**
 
 ![griasdi_mvvm_ui_with_multi_line_edit_box_as_of_20230527_1321](https://github.com/makersdelite/Griasdi/assets/49730186/9261c6c7-31a9-48a2-835a-4d4d69b43c4d)
