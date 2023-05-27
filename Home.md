@@ -6,6 +6,10 @@ Guess I had a clown for breakfast the other day when it comes of thinking about 
 
 Basically and at a first glance the current implementation approaches of Griasdi-MVVM Concept is looking good: There are no more direct Windows Forms references on the scene and adding an EditBox to the UI (=User Interface) is basically dead simple: this.AddButton(name, caption) e.g. this.AddButton("CMD-SHOW-ME-THE-MAGIC", "Show Me The Magic") simply "renders" a Button on the screen resp. actually adds a Windows Forms Button Control to the controls collection of the native "MainView" form. Anyways, an implementer does not need to know anymore how to do this natively using Windows Forms. This specific domain know-how is encapsulated and therefore hidden from the human implementer. 
 
+At least two main aspects are annoying at the moment:
+
+1. "Dumb" adding any Control to the Ui without any useful structuring
+2. The current distinct or discrete event handling when a user clicks on a Windows Forms Button the event is abstracted away upstream but still too specific. Should a ViewModel propagate discrete events like ViewModelClicked at all ? Or would it be more appropriate to do a further abstraction and simply provide some sort of 'notification' like in the 'official' MVVM pattern when ['property change notification' (ext.)](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/data/how-to-implement-property-change-notification?view=netframeworkdesktop-4.8) comes into play.
 
 **As of 2023-05-27 still playing around with some small refactory approaches regarding ViewModelFactory**
 
