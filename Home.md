@@ -16,7 +16,7 @@ At least two main aspects are annoying at the moment:
 
 ![griasdi_mvvm_ui_wireframe_aggregation_of_related_viewmodels_controls_as_of_20230527_1516](https://github.com/makersdelite/Griasdi/assets/49730186/372245bc-fa98-498a-bc9e-e9c9f83c2a14)
 
-_ A simple wireframe drawn with Pixel based Microsoft Paint showing basic concepts _
+_A simple wireframe drawn with Pixel based Microsoft Paint showing basic concepts_
 
 2. The current distinct or discrete event handling when a user clicks on a Windows Forms Button the event is abstracted away upstream but still too specific. Should a ViewModel propagate discrete events like ViewModelClicked at all ? Or would it be more appropriate to do a further abstraction and simply provide some sort of 'notification' like in the 'official' MVVM pattern when ['property change notification' (ext.)](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/data/how-to-implement-property-change-notification?view=netframeworkdesktop-4.8) comes into play.
 
