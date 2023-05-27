@@ -48,6 +48,18 @@ namespace Griasdi.Mvvms.ViewModels.Factories
 }
 ```
 
+Using this hand made factory implementation within the consuming code is dead simple:
+
+```
+            var sb2 = ViewModelFactory.Get("STANDARD-BUTTON") as ButtonViewModel;
+            sb2.SetValue("Settings");
+            sb2.ViewModelClicked += Sb0_ViewModelClicked;
+            this.Add("SETTINGS-BUTTON",sb2);
+            #endregion
+```
+
+
+
 **As of 2023-05-25 a very simple MVVM framework has been implemented comprising an application main view and an app exit validation message box when a user accidentally clicks on [x]-button of view header area:**
 
 ![image](https://github.com/makersdelite/Griasdi/assets/49730186/56a7a8f3-9790-4840-ae18-c74519184a3c)
