@@ -8,6 +8,45 @@ Guess I had a clown for breakfast the other day when it comes of thinking about 
 
 A very simple - hard wired - factory provides ready-to-go objects freshly created based on their distinct blueprints resp. class definitions. I'm sure this isn't IoC (= Inversion of Control) at all but a nice try not to create instances always using the 'new' keyword. Anyways, the consuming code does not know - and has not to know - any implementation details, but only has to know which distinct key name has to be provided to the ViewModelFactory.Get(keyName) method. ViewModelFactory itself is implemented as a so called static class. Therefore only on single object of this type does reside in memory. It seems to be a [common (ext.)](https://stackoverflow.com/questions/16394724/factory-pattern-in-c-sharp) practice to do so. 
 
+```
+namespace Griasdi.Mvvms.ViewModels.Factories
+{
+    public static class ViewModelFactory
+    {
+        public static ViewModelBase Get(string name)
+        {
+            ViewModelBase retVal = null;
+            #region method exit strategy
+            if (name == null)
+            {
+                return retVal;
+            }
+            if(name.Length == 0)
+            {
+                return retVal;
+            }
+            #endregion
+            var nameRefined = name.Trim().ToUpper();
+            switch (nameRefined)
+            {
+                case "SINGLE-LINE-EDIT-BOX":
+                    retVal = new SingleLineEditBoxViewModel();
+                    break;
+                case "MULTI-LINE-EDIT-BOX":
+                    retVal = new MultiLineEditBoxViewModel();
+                    break;
+                case "STANDARD-BUTTON":
+                    retVal = new StandardButtonViewModel();
+                    break;
+                default:
+                    break;
+            }
+            retVal.Build();
+            return retVal;
+        }
+    }
+}
+```
 
 **As of 2023-05-25 a very simple MVVM framework has been implemented comprising an application main view and an app exit validation message box when a user accidentally clicks on [x]-button of view header area:**
 
