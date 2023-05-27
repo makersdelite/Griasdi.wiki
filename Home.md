@@ -2,7 +2,7 @@ Welcome to the Griasdi wiki!
 
 Guess I had a clown for breakfast the other day when it comes of thinking about the repo resp. application name. Griasdi - "Griass Di" - derives from "Grüsse Dich" literally a translation for "greet you" - and is derived from bavarian german tongue for "hello", "hi". Therefore I do strongly hope that everyone recognizes this repo project as an educational prototyping project. GriasdiWinFormApp and related stuff is not for production at all. It is more a nice playground for some experiments. By the way: Visual Studio 2022 community edition has been used to create the app at the first place and push the stuff towards github. Believe it or not: I do have no clue at all how version control of a software project works, and software engineering or development either. This is all private and non-commercial. All used brand names are the property of the respective brand owners.
 
-**As of 2023-05-27 a small enhancement has been developed: a StandardButtonViewModel with subsequent classes for corresponding view controls resp. native view controls using a Windows Forms Button.
+**As of 2023-05-27 a small enhancement has been developed: a StandardButtonViewModel with subsequent classes for corresponding view controls resp. native view controls using a Windows Forms Button.**
 
 ![griasdi_mvvm_ui_with_button_vm_as_of_20230527_0858](https://github.com/makersdelite/Griasdi/assets/49730186/e4765b83-b685-4a91-bdf3-aec01176f57b)
 
