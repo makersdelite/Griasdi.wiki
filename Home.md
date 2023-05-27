@@ -78,7 +78,7 @@ To visualize this generic "power" a completely different picture could help to g
 
 Finally any desired composite object structure can be defined and added to a directed graph if all components or objects are derived from GriasdiBase. 
 
-![SKETCH_BRIDGE_HOUSE_EXPRESSED_MAINSTATION_WITH_DIGITAL_SIGNAGE_APP_SKETCHUP_V1](https://github.com/makersdelite/Griasdi/assets/49730186/c3afc521-3756-4910-8803-5b46cb229b95)
+![griasdi_mvvm_vizualization_of_directed_graph_power_of_griasdibase_parent_children](https://github.com/makersdelite/Griasdi/assets/49730186/b4b67c27-f42c-41e8-9e0e-5afcbe225803)
 
 So, if one wants to store the characterstic elements of a mainstation e.g. the clock of the main station or the building itself with its elements as long the condition "mainstation is derived from GriasdiBase" or "main station clock is derived from GriasdiBase" these objects e.g GriasdiMainstation, GriasdiMainstationClock could be added to the directed Graph of type GriasdiBase.
 
