@@ -72,8 +72,11 @@ This simple method in base class GriasdiBase already - basically - does the tric
         }
 ```
 
-***
+To visualize this generic "power" a completely different picture could help to get the point:
 
+![SKETCH_CIRCLE_RING_INSET_SOLITAIRE_STRUCTURE_V000A](https://github.com/makersdelite/Griasdi/assets/49730186/70651597-f44f-48a2-a62a-24c3b764822c)
+
+***
 
 **As of 2023-05-27 to me further efforts regarding architecture and abstraction seem to be appropriate**
 
