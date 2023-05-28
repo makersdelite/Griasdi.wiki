@@ -24,6 +24,10 @@ Simply add the new app resp. exhibitor booth to the main view model dictionary o
             #endregion
 ```
 
+At the moment there are two separate projects defined within PLAYGROUND/TRADEFAIRS/APPS
+
+![griasdi_trade_fair_mvvm_concept_idea_with_different_exhibitor_apps_as_separate_projects_as_of_20230528_1731](https://github.com/makersdelite/Griasdi/assets/49730186/c5fed65c-d1ff-4c96-9ab7-ce544f5ed5ea)
+
 ***
 
 **As of 2023-05-28 Conceptual: Ok, here is the very first spike showing an app module of a sample exhibitor - app 'GreetingTranslatorApp' based on the forementioned industrial trade fair idea**
