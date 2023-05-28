@@ -4,7 +4,7 @@ Guess I had a clown for breakfast the other day when it comes of thinking about 
 
 ***
 
-**As of 2023-05-28 Conceptual: Ok, here is the very first spike showing an app module of exhibitor - app GreetingTranslatorApp**
+**As of 2023-05-28 Conceptual: Ok, here is the very first spike showing an app module of exhibitor - app GreetingTranslatorApp based on the forementioned industrial trade fair idea**
 
 ![griasdi-mvv-ui-very-first-spike-tradefair-exhibitor-concept-20230528-1452](https://github.com/makersdelite/Griasdi/assets/49730186/d1b9a79b-88d8-4c85-bcb7-4d6968b4626f)
 
