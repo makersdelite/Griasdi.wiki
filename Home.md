@@ -38,6 +38,14 @@ bring-your-own: individual booth or stand concepts are welcome as long specific 
 - bring-your-own: individual personality, architecture, businesses, etc.
 ***
 
+I like cherry picking ! What's about taking all the best of each metaphor:
+
+** Griasdi-MVVM - metaphor**
+- main actors: host, guest, visitors
+- location: universal, individual
+- services: pre-configured base services
+- communications: unified messaging system transparent to the actors at the first place
+- bring-your-own: do what you want as long your individual appearance and behavior fits into the hosting ecosystem
 
 **As of 2023-05-27 Conceptual: How about implementing large scale apps with Griasdi-MVVM ?**
 
