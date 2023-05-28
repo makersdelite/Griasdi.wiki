@@ -29,7 +29,6 @@ services: pre-configured like catering, power supply, advertising, employment of
 communications: phone, mobile phone, internet, WLAN, paper, talking
 mobility: shuttle service
 bring-your-own: individual booth or stand concepts are welcome as long specific fair guide lines are met
-***
 
 **City - methaphor**
 main actors: city administration, city dwellers, tourists, others
@@ -37,6 +36,8 @@ location: universal, individual
 services: city hall, schools, universities, train stations, airports, subway, hospitals, sport stadiums, public swimming pools, etc.
 communications: phone, mobile phone, internet, WLAN, paper, talking, pneumatic tubes in rare cases, etc.
 bring-your-own: individual personality, architecture, businesses, etc.
+***
+
 
 **As of 2023-05-27 Conceptual: How about implementing large scale apps with Griasdi-MVVM ?**
 
