@@ -11,7 +11,7 @@ Guess I had a clown for breakfast the other day when it comes of thinking about 
 Simply add the new app resp. exhibitor booth to the main view model dictionary of GriasdiAppMainViewModel:
 
 ```
-     #region very first try to "inject" an external app logic of type "exhibitor" following tradefair idea to the mvvm platform
+            #region very first try to "inject" an external app logic of type "exhibitor" following tradefair idea to the mvvm platform
             var exhibitor0 = new GreetingTranslatorApp();
             exhibitor0.Build();
             var vmExhibitor0 = exhibitor0.ViewModel;
