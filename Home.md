@@ -2,6 +2,18 @@ Welcome to the Griasdi wiki!
 
 Guess I had a clown for breakfast the other day when it comes of thinking about the repo resp. application name. Griasdi - "Griass Di" - derives from "Grüsse Dich" literally a translation for "greet you" - and is derived from bavarian german tongue for "hello", "hi". Therefore I do strongly hope that everyone recognizes this repo project as an educational prototyping project. GriasdiWinFormApp and related stuff is not for production at all. It is more a nice playground for some experiments. By the way: Visual Studio 2022 community edition has been used to create the app at the first place and push the stuff towards github. This is all private and non-commercial. All used brand names are the property of the respective brand owners.
 
+***
+
+**As of 2023-05-28 Conceptual: Ok, what if Griasdi-MVVM would be based on a industrial trade fair idea**
+
+It is very appealing to me to start with the City-metaphor at first place to get the whole picture what Griasdi-MVVM is all about but for now I'm going for the industrial trade fair - metaphor because of it's 'closed' character. Why ? Simply to keep things simple at the moment. Cities are way more flexible and open. I will take this step a bit later.
+
+So, some minutes ago I tried to switch my role from developer to a virtual trade fair exhibitor who has no clue at all how to act as an exhibitor and want's to show his products on a specific fair. Nice try ! To me as an layman regarding industrial trade fairs in common and acting as an exhibitor it's kind a hard to find an appropriate entry point to simply consume the pre-configured services: "I want to be a successful exhibitor on this specific fair. Please where is the pre-configured workflow process to that in the right order and in budget like renting a car for a trip". Not so easy !
+
+**What I learned so far:**
+
+If Griasdi-MVVM is acting like a industrial trading fair I have to expose or communicate a kind of standardized and very easy way to help boarding an potential exhibitor by e.g. providing an configuration assistant or a step-by-step description to do so. 
+
 
 ***
 
