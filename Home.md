@@ -4,6 +4,28 @@ Guess I had a clown for breakfast the other day when it comes of thinking about 
 
 ***
 
+**As of 2023-05-28 Conceptual: Nice, as a kind of proof of concept an completely different exhibitor app 'OcrEngineApp' has been created and added to the nested rendering tree. Voilà ! Seems to be added properly. Different content fields and a button.**
+
+![griasdi-mvv-ui-very-first-spike-tradefair-exhibitor-with-another-exhibitor-booth-concept-20230528-1724](https://github.com/makersdelite/Griasdi/assets/49730186/157c33f2-c13d-4929-b985-19716d0da1cf)
+
+Simply add the new app resp. exhibitor booth to the main view model dictionary of GriasdiAppMainViewModel:
+
+```
+     #region very first try to "inject" an external app logic of type "exhibitor" following tradefair idea to the mvvm platform
+            var exhibitor0 = new GreetingTranslatorApp();
+            exhibitor0.Build();
+            var vmExhibitor0 = exhibitor0.ViewModel;
+            this.Add(vmExhibitor0);
+
+            var exhibitor1 = new OcrEngineApp();
+            exhibitor1.Build();
+            var vmExhibitor1 = exhibitor1.ViewModel;
+            this.Add(vmExhibitor1);
+            #endregion
+```
+
+***
+
 **As of 2023-05-28 Conceptual: Ok, here is the very first spike showing an app module of a sample exhibitor - app 'GreetingTranslatorApp' based on the forementioned industrial trade fair idea**
 
 "Hi, what is Griasdi-MVVM all about ?" - "Oh, it works like an industrial trading fair where the main actors are Griasdi-MVVM as operational host, individual apps as exhibitors and users as visitors. Dead simple."
