@@ -16,18 +16,18 @@ I'm thinking back and forth regarding a large scale MVVM concept. Who are the ma
 - bring-your-own: food, drinks, personality
 
 **Hotel - metaphor**
-main actors: host and guests
-location: standardized e.g. hotel system chains up to very individual
-services: pre-configured kitchen, restaurants, restaurant for breakfast, restaurant for lunch + dinner, bar, night-club, coiffeur, super-market, room-service, laundry, rent-a-car, rent-a-bike, etc.
-communications: phone, internet
-bring-your-own: -
+- main actors: host and guests
+- location: standardized e.g. hotel system chains up to very individual
+- services: pre-configured kitchen, restaurants, restaurant for breakfast, restaurant for lunch + dinner, bar, night-club, coiffeur, super-market, room-service, laundry, rent-a-car, rent-a-bike, etc.
+- communications: phone, internet
+- bring-your-own: -
 
 **Industrial or trade fair - metaphor**
-main actors: organizing host, exhibitors, visitors
-location: universal, individual
-services: pre-configured like catering, power supply, advertising, employment office, coffee-shops, [etc. (ext.)](https://messe-muenchen.de/en/services/trade-fair-participation/trade-fair-services/service-types/services-on-site.php)  
-communications: phone, mobile phone, internet, WLAN, paper, talking
-mobility: shuttle service
+- main actors: organizing host, exhibitors, visitors
+- location: universal, individual
+- services: pre-configured like catering, power supply, advertising, employment office, coffee-shops, [etc. (ext.)](https://messe-muenchen.de/en/services/trade-fair-participation/trade-fair-services/service-types/services-on-site.php)  
+- communications: phone, mobile phone, internet, WLAN, paper, talking
+- mobility: shuttle service
 bring-your-own: individual booth or stand concepts are welcome as long specific fair guide lines are met
 
 **City - methaphor**
