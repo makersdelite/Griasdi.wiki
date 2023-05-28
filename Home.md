@@ -23,7 +23,7 @@ I'm thinking back and forth regarding a large scale MVVM concept. Who are the ma
 - bring-your-own: -
 
 **Industrial or trade fair - metaphor**
-- main actors: organizing host, exhibitors, visitors
+- main actors: operational host, organizing host, exhibitors, visitors
 - location: universal, individual
 - services: pre-configured like catering, power supply, advertising, employment office, coffee-shops, [etc. (ext.)](https://messe-muenchen.de/en/services/trade-fair-participation/trade-fair-services/service-types/services-on-site.php)  
 - communications: phone, mobile phone, internet, WLAN, paper, talking
@@ -33,7 +33,7 @@ bring-your-own: individual booth or stand concepts are welcome as long specific 
 **City - methaphor**
 - main actors: city administration, city dwellers, tourists, others
 - location: universal, individual
-- services: city hall, schools, universities, train stations, airports, subway, hospitals, sport stadiums, public swimming pools, etc.
+- services: city hall, news press, schools, universities, train stations, airports, subway, hospitals, sport stadiums, public swimming pools, etc.
 - communications: phone, mobile phone, internet, WLAN, paper, talking, pneumatic tubes in rare cases, etc.
 - bring-your-own: individual personality, architecture, businesses, etc.
 ***
@@ -41,9 +41,9 @@ bring-your-own: individual booth or stand concepts are welcome as long specific 
 I like cherry picking ! What's about taking all the best of each metaphor:
 
 **Griasdi-MVVM - metaphor**
-- main actors: host, guest, visitors
+- main actors: operational host, organizing host, exhibitors, visitors, guest
 - location: universal, individual
-- services: pre-configured base services
+- services: pre-configured base services, news press
 - communications: unified messaging system transparent to the actors at the first place
 - bring-your-own: do what you want as long your individual appearance and behavior fits into the hosting ecosystem
 
