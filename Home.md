@@ -4,7 +4,7 @@ Guess I had a clown for breakfast the other day when it comes of thinking about 
 
 ***
 
-**As of 2023-05-28 Conceptual: Ok, here is the very first spike showing an app module of exhibitor - app GreetingTranslatorApp based on the forementioned industrial trade fair idea**
+**As of 2023-05-28 Conceptual: Ok, here is the very first spike showing an app module of a sample exhibitor - app 'GreetingTranslatorApp' based on the forementioned industrial trade fair idea**
 
 "Hi, what is Griasdi-MVVM all about ?" - "Oh, it works like an industrial trading fair where the main actors are Griasdi-MVVM as operational host, individual apps as exhibitors and users as visitors. Dead simple."
 
