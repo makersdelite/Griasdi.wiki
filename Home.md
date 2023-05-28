@@ -4,7 +4,7 @@ Guess I had a clown for breakfast the other day when it comes of thinking about 
 
 ***
 
-**As of 2023-05-28 Conceptual: Ok, what if Griasdi-MVVM would be based on a industrial trade fair idea**
+**As of 2023-05-28 Conceptual: Ok, what if Griasdi-MVVM would be based on an industrial trade fair idea**
 
 It is very appealing to me to start with the City-metaphor at first place to get the whole picture what Griasdi-MVVM is all about but for now I'm going for the industrial trade fair - metaphor because of it's 'closed' character. Why ? Simply to keep things simple at the moment. Cities are way more flexible and open. I will take this step a bit later.
 
