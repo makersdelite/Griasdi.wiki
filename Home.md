@@ -101,19 +101,12 @@ And later on it is using it's brand new Render()-method because the 'trade fair'
 
 2. When 'MainView' shows up a native Windows Form Panel - Control that represents the native view of the GreetingTranslatorApp basically is added to the collection of child controls of 'MainView'.
 
-3. Before step 2 took place the module representation - also a panel - of GreetingTranslatorOverview has been populated with some SingleLineEditBox-Controls resp. its native TextBox-representations.
-
+3. Before step 2 took place the module representation - also a panel - of GreetingTranslatorOverview has been populated with some SingleLineEditBox-Controls resp. its native TextBox-representations whereas the filled panel of GreetingTranslatorOverview has been added to the controls of parent GreetingTranslatorApp-panel
 
 As a result basically a nested tree of controls has been 'rendered' to the screen:
-
-MainView --|
-           |--- GreetingTranslatorApp-Panel --|
-                                              |--- GreetingTranslatorOverview-Panel--|
-                                                                                     |--- SingleLineEditBox-Control 1
-                                                                                     |--- SingleLineEditBox-Control 2  
-                                                                                     |--- SingleLineEditBox-Control 3
-            
-
+           
+![griasdi_mvvm_ui_rendering_nested_controls_as_of_20230528_1609](https://github.com/makersdelite/Griasdi/assets/49730186/34eb0d3e-74ee-4d03-a1ce-caa10df9bc3f)
+ 
 GreetingTranslatorOverviewViewModel comprises a Build() and a kind of corresponding Render()-method to provide the specific controls on the one hand and the other hand the 'domain specific' know-how how to render resp. add native child controls to the panel parent control.
 
 ```
