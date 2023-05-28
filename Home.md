@@ -5,6 +5,39 @@ Guess I had a clown for breakfast the other day when it comes of thinking about 
 
 ***
 
+**As of 2023-05-28 Conceptual: Is a real world metaphor out there regarding Griasdi-MVVM to get the whole picture ?**
+
+I'm thinking back and forth regarding a large scale MVVM concept. Who are the main actors of the scene ? Where are they located ? Could one employ human built organizational structures like cities, countries or the at least the entire world. Just kidding ! But to get to my point: What is MVVM resp. Griasdi-MVVM all about ? Is it a library, a framework or simply a hosting container that provides relevant infrastructure to operate properly on a Windows operating system using .NET platform ? So, do we talk about a party methaphor? Do Griasdi-MVVM simply acts as a host and basically provides hospitality and all kind of services to all different guests ? Or does the idea of a grand hotel or an industrial fair fit better into the concept ?
+
+**Party - metaphor**
+main actors: host and guests
+location: universal or individual
+services: food, drinks, dancing, talking
+bring-your-own: food, drinks, personality
+
+**Hotel - metaphor**
+main actors: host and guests
+location: standardized e.g. hotel system chains up to very individual
+services: pre-configured kitchen, restaurants, restaurant for breakfast, restaurant for lunch + dinner, bar, night-club, coiffeur, super-market, room-service, laundry, rent-a-car, rent-a-bike, etc.
+communications: phone, internet
+bring-your-own: -
+
+**Industrial or trade fair - metaphor**
+main actors: organizing host, exhibitors, visitors
+location: universal, individual
+services: pre-configured like catering, power supply, advertising, employment office, coffee-shops, [etc. (ext.)](https://messe-muenchen.de/en/services/trade-fair-participation/trade-fair-services/service-types/services-on-site.php)  
+communications: phone, mobile phone, internet, WLAN, paper, talking
+mobility: shuttle service
+bring-your-own: individual booth or stand concepts are welcome as long specific fair guide lines are met
+***
+
+**City - methaphor**
+main actors: city administration, city dwellers, tourists, others
+location: universal, individual
+services: city hall, schools, universities, train stations, airports, subway, hospitals, sport stadiums, public swimming pools, etc.
+communications: phone, mobile phone, internet, WLAN, paper, talking, pneumatic tubes in rare cases, etc.
+bring-your-own: individual personality, architecture, businesses, etc.
+
 **As of 2023-05-27 Conceptual: How about implementing large scale apps with Griasdi-MVVM ?**
 
 At this point one have to think about large scale apps that should be implementable using Griasdi-MVVM concept form a scalability perspective. Main question so far: "How could be an "injecting" of any arbitrary business or system app - that needs a scalable ui experience - applied to Griasdi-MVVM ?" like this abstract overview illustrates:
