@@ -95,7 +95,7 @@ where the main change is to setup or reference an external exhibitor app:
             #endregion
 ```
 
-And later on it is using it's brand new Render()-method because the 'trade fair' - app does not know anything how to render a GreetingTranslatorApp. Therefore an virtual Render()-method has been added to the ViewModelBase base class whereas the regarding app simply puts its specific implementation to a overridden Render()-method. By the way: "Rendering" means in the scope of classic Windows Forms operations that dynamically and programmatically desired controls are added to parent collections. The result is a directed graph of nested windows forms controls. For example for now there is a very simple workflow: 
+And later on it is using it's brand new Render()-method because the 'trade fair' - app does not know anything how to render a GreetingTranslatorApp. Therefore an virtual Render()-method has been added to the ViewModelBase base class whereas the regarding app simply puts its specific implementation to an overridden Render()-method. By the way: "Rendering" means in the scope of classic Windows Forms (without drawing by means of GDI+ based Drawing.dll) operations that dynamically and programmatically desired controls are added to parent collections. The result is a directed graph of nested windows forms controls. For example for now there is a very simple workflow: 
 
 1. GriasdiWinFormApp starts via program.cs the corresponding GriasdiAppContext. GriasdiAppContext starts the GriasdiAppViewModel where subsequently the native Windows Forms Form 'MainView' will be opened on screen. As a standard each native Windows Form Form or UserControl comprises a collection of type Control that can be filled step by step
 
