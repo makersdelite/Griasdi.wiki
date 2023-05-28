@@ -40,7 +40,7 @@ bring-your-own: individual booth or stand concepts are welcome as long specific 
 
 I like cherry picking ! What's about taking all the best of each metaphor:
 
-** Griasdi-MVVM - metaphor**
+**Griasdi-MVVM - metaphor**
 - main actors: host, guest, visitors
 - location: universal, individual
 - services: pre-configured base services
