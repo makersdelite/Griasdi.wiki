@@ -12,7 +12,7 @@ So, some minutes ago I tried to switch my role from developer to a virtual trade
 
 **What I learned so far:**
 
-If Griasdi-MVVM is acting like an industrial trading fair I have to expose or communicate a kind of standardized and very easy way to help boarding an potential exhibitor by e.g. providing an configuration assistant or a step-by-step description to do so. 
+If Griasdi-MVVM is acting like an industrial trading fair I have to expose or communicate a kind of standardized and very easy way to help boarding an potential exhibitor by e.g. providing an configuration assistant or a step-by-step description to do so. I'm so exited: Do we enter the world of interfaces right now ? I'm afraid so. Just kidding ! Griasdi-MVVM literally calls aloud for precise and well implemented interfaces. "So, you want to enjoy my MVVM services ? Go ahead, simply click on this button and you are ready to go !".  
 
 
 ***
