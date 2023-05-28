@@ -10,10 +10,10 @@ Guess I had a clown for breakfast the other day when it comes of thinking about 
 I'm thinking back and forth regarding a large scale MVVM concept. Who are the main actors of the scene ? Where are they located ? Could one employ human built organizational structures like cities, countries or the at least the entire world. Just kidding ! But to get to my point: What is MVVM resp. Griasdi-MVVM all about ? Is it a library, a framework or simply a hosting container that provides relevant infrastructure to operate properly on a Windows operating system using .NET platform ? So, do we talk about a party methaphor? Do Griasdi-MVVM simply acts as a host and basically provides hospitality and all kind of services to all different guests ? Or does the idea of a grand hotel or an industrial fair fit better into the concept ?
 
 **Party - metaphor**
-main actors: host and guests
-location: universal or individual
-services: food, drinks, dancing, talking
-bring-your-own: food, drinks, personality
+- main actors: host and guests
+- location: universal or individual
+- services: food, drinks, dancing, talking
+- bring-your-own: food, drinks, personality
 
 **Hotel - metaphor**
 main actors: host and guests
