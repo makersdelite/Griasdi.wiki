@@ -10,7 +10,7 @@ Guess I had a clown for breakfast the other day when it comes of thinking about 
 
 ![griasdi-mvv-ui-very-first-spike-tradefair-exhibitor-concept-20230528-1452](https://github.com/makersdelite/Griasdi/assets/49730186/d1b9a79b-88d8-4c85-bcb7-4d6968b4626f)
 
-To get this spike result some a playground area has been established and some classes that derive from GriasdiBase and ViewModelBase to name a few. Some refactoring took place: 
+To get this spike result a PLAYGROUND area has been established and some classes that derive from GriasdiBase and ViewModelBase to name a few. Some refactoring took place: 
 
 ```
 namespace GriasdiWinFormApp.MVVMS.VIEWMODELS
