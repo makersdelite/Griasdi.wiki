@@ -103,6 +103,7 @@ And later on it is using it's brand new Render()-method because the 'trade fair'
 
 3. Before step 2 took place the module representation - also a panel - of GreetingTranslatorOverview has been populated with some SingleLineEditBox-Controls resp. its native TextBox-representations.
 
+
 As a result basically a nested tree of controls has been 'rendered' to the screen:
 
 MainView --|
@@ -114,6 +115,115 @@ MainView --|
             
 
 GreetingTranslatorOverviewViewModel comprises a Build() and a kind of corresponding Render()-method to provide the specific controls on the one hand and the other hand the 'domain specific' know-how how to render resp. add native child controls to the panel parent control.
+
+```
+namespace Griasdi.Apps.GreetingTranslatorApps.MVVMS.VIEWMODELS
+{
+    public class GreetingTranslatorOverviewViewModel: ViewControlViewModelBase
+    {
+        public GreetingTranslatorOverviewViewModel() 
+        {
+        }
+
+        public override void Build()
+        {
+            var vmInfoPart = new StandardPanelViewModel();
+            vmInfoPart.Build();
+            this.Add("INFO-PART-PANEL",vmInfoPart);
+
+
+            var view = vmInfoPart.View as StandardPanelViewControl;
+            if (view == null)
+            {
+                return;
+            }
+            this.View = view;
+
+            var sleb0 = ViewModelFactory.GetSingleLineEditBox("GREETING-ITALIAN-EDIT-BOX","Ciao");
+            vmInfoPart.Add(sleb0);
+
+            var sleb1 = ViewModelFactory.GetSingleLineEditBox("GREETING-BAVARIAN-EDIT-BOX", "Griasdi");
+            vmInfoPart.Add(sleb1);
+
+            var sleb2 = ViewModelFactory.GetSingleLineEditBox("GREETING-NORTHERN-DE-HAMBURG-EDIT-BOX", "Moin");
+            vmInfoPart.Add(sleb2);
+
+            var sleb3 = ViewModelFactory.GetSingleLineEditBox("GREETING-NORTHERN-DE-HAMBURG-CHATTY-EDIT-BOX", "Moin Moin");
+            vmInfoPart.Add(sleb3);
+        }
+
+        public override void Render()
+        {
+            #region method exit strategy
+            if (this.Children == null)
+            {
+                return;
+            }
+
+
+            var vmInfoPart = this.Children["INFO-PART-PANEL"] as ViewModelBase;
+            if(vmInfoPart == null)
+            {
+                return;
+            }
+
+            var view = vmInfoPart.View as StandardPanelViewControl;
+            if(view==null)
+            {
+                return;
+            }
+            var nativeView = view.NativeViewControl as PanelNativeViewControl;
+            if(nativeView==null)
+            {
+                return;
+            }
+            #endregion
+            nativeView.Dock = System.Windows.Forms.DockStyle.None;
+            nativeView.BackColor = Color.White;
+
+            var vmTopOffset = 10;
+            var vmRunningTop = vmTopOffset;
+            foreach (var childVm in vmInfoPart.Children)
+            {
+                var vm = childVm.Value as ViewControlViewModelBase;
+                if (vm == null)
+                {
+                    continue;
+                }
+
+                var vx = vm.View as ViewControlBase;
+                var vxNative = vx.NativeViewControl;
+                vxNative.SetTop(vmRunningTop);
+                vxNative.SetLeft(10);
+                vxNative.SetWidth(300);
+
+
+                if (vm is MultiLineEditBoxViewModel)
+                {
+                    vxNative.SetHeight(125);
+                }
+                else
+                {
+                    if (vm is SingleLineEditBoxViewModel)
+                    {
+                        vxNative.SetHeight(22);
+                    }
+                    if (vm is ButtonViewModel)
+                    {
+                        vxNative.SetHeight(50);
+                    }
+                }
+
+
+
+                nativeView.GetPanel().Controls.Add(vxNative);
+                vmRunningTop += vxNative.Height + 5;
+            }
+
+        }
+    }
+}
+```
 
 _Info: Unfortunately at the moment there has been a ugly mix of dependencies established to get the spike work: Native Windows Forms references have been set into view model classes resp. objects of type ViewModelBase. This is only for now. Later on - when refactoring takes place - there only will reside custom View and Model references._
 
