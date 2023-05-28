@@ -4,6 +4,12 @@ Guess I had a clown for breakfast the other day when it comes of thinking about 
 
 ***
 
+**As of 2023-05-28 Conceptual: Ok, here is the very first spike showing an app module of exhibitor - app GreetingTranslatorApp**
+
+![griasdi-mvv-ui-very-first-spike-tradefair-exhibitor-concept-20230528-1452](https://github.com/makersdelite/Griasdi/assets/49730186/d1b9a79b-88d8-4c85-bcb7-4d6968b4626f)
+
+***
+
 **As of 2023-05-28 Conceptual: Ok, what if Griasdi-MVVM would be based on an industrial trade fair idea**
 
 It is very appealing to me to start with the City-metaphor at first place to get the whole picture what Griasdi-MVVM is all about but for now I'm going for the industrial trade fair - metaphor because of it's of 'closed' character. Why ? Simply to keep things simple at the moment. Cities are way more flexible and open. I will take this step a bit later.
