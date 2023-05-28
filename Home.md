@@ -6,7 +6,7 @@ Guess I had a clown for breakfast the other day when it comes of thinking about 
 
 **As of 2023-05-28 Conceptual: Ok, what if Griasdi-MVVM would be based on an industrial trade fair idea**
 
-It is very appealing to me to start with the City-metaphor at first place to get the whole picture what Griasdi-MVVM is all about but for now I'm going for the industrial trade fair - metaphor because of it's 'closed' character. Why ? Simply to keep things simple at the moment. Cities are way more flexible and open. I will take this step a bit later.
+It is very appealing to me to start with the City-metaphor at first place to get the whole picture what Griasdi-MVVM is all about but for now I'm going for the industrial trade fair - metaphor because of it's of 'closed' character. Why ? Simply to keep things simple at the moment. Cities are way more flexible and open. I will take this step a bit later.
 
 So, some minutes ago I tried to switch my role from developer to a virtual trade fair exhibitor who has no clue at all how to act as an exhibitor and want's to show his products on a specific fair. Nice try ! To me as an layman regarding industrial trade fairs in common and acting as an exhibitor it's kind a hard to find an appropriate entry point to simply consume the pre-configured services: "I want to be a successful exhibitor on this specific fair. Please where is the pre-configured workflow process to that in the right order and in budget like renting a car for a trip". Not so easy !
 
