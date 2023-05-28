@@ -6,7 +6,117 @@ Guess I had a clown for breakfast the other day when it comes of thinking about 
 
 **As of 2023-05-28 Conceptual: Ok, here is the very first spike showing an app module of exhibitor - app GreetingTranslatorApp based on the forementioned industrial trade fair idea**
 
+"Hi, what is Griasdi-MVVM all about ?" - "Oh, it is operating like a industrial trading fair where the main actors are Griasdi-MVVM as operational host, individual apps as exhibitors and user as visitors. Dead simple."
+
 ![griasdi-mvv-ui-very-first-spike-tradefair-exhibitor-concept-20230528-1452](https://github.com/makersdelite/Griasdi/assets/49730186/d1b9a79b-88d8-4c85-bcb7-4d6968b4626f)
+
+To get this spike result some a playground area has been established and some classes that derive from GriasdiBase and ViewModelBase to name a few. Some refactoring took place: 
+
+```
+namespace GriasdiWinFormApp.MVVMS.VIEWMODELS
+{
+    public class GriasdiAppMainViewModel:ViewViewModelBase
+    {
+        public GriasdiAppMainViewModel()
+        {
+        }
+
+        public override void Build()
+        {
+            var view = new GriasdiAppMainView();
+            view.Build();
+            this.SetView(view);
+            this.RegisterEvents();
+
+            #region very first try to "inject" an external app logic of type "exhibitor" following tradefair idea to the mvvm platform
+            var exhibitor0 = new GreetingTranslatorApp();
+            exhibitor0.Build();
+            var vmExhibitor0 = exhibitor0.ViewModel;
+            this.Add(vmExhibitor0);
+            #endregion
+
+            //temp render section
+            if (this.Children == null)
+            {
+                return;
+            }
+            var vmTopOffset = 10;
+            var vmRunningTop = vmTopOffset;
+            foreach (var childVm in this.Children)
+            {
+                var vm = childVm.Value as ViewControlViewModelBase;
+                if(vm == null)
+                {
+                    continue;
+                }
+
+                #region run specific Render() - method of viewmodel in scope
+                vm.Render();
+                #endregion
+
+                var vx = vm.View as ViewControlBase;
+                var vxNative = vx.NativeViewControl;
+                vxNative.SetTop(vmRunningTop);
+                vxNative.SetLeft(10);
+                vxNative.SetWidth(750);
+
+
+                if (vm is MultiLineEditBoxViewModel)
+                {
+                    vxNative.SetHeight(125);
+                }
+                else
+                {
+                    if (vm is SingleLineEditBoxViewModel)
+                    {
+                        vxNative.SetHeight(22);
+                    }
+                    if(vm is ButtonViewModel) 
+                    {
+                        vxNative.SetHeight(50);
+                    }
+                }
+                view.NativeView.Controls.Add(vxNative);
+                vmRunningTop += vxNative.Height + 5;
+            }
+            
+
+        }
+```
+
+where the main change is to setup or reference an external exhibitor app:
+
+```
+            #region very first try to "inject" an external app logic of type "exhibitor" following tradefair idea to the mvvm platform
+            var exhibitor0 = new GreetingTranslatorApp();
+            exhibitor0.Build();
+            var vmExhibitor0 = exhibitor0.ViewModel;
+            this.Add(vmExhibitor0);
+            #endregion
+```
+
+And later on it is using it's brand new Render()-method because the 'trade fair' - app does not know anything how to render a GreetingTranslatorApp. Therefore an virtual Render()-method has been added to the ViewModelBase base class whereas the regarding app simply puts its specific implementation to a overridden Render()-method. By the way: "Rendering" means in the scope of classic Windows Forms operations that dynamically and programmatically desired controls are added to parent collections. The result is a directed graph of nested windows forms controls. For example for now there is a very simple workflow: 
+
+1. GriasdiWinFormApp starts via program.cs the corresponding GriasdiAppContext. GriasdiAppContext starts the GriasdiAppViewModel where subsequently the native Windows Forms Form 'MainView' will be opened on screen. As a standard each native Windows Form Form or UserControl comprises a collection of type Control that can be filled step by step
+
+2. When 'MainView' shows up a native Windows Form Panel - Control that represents the native view of the GreetingTranslatorApp basically is added to the collection of child controls of 'MainView'.
+
+3. Before step 2 took place the module representation - also a panel - of GreetingTranslatorOverview has been populated with some SingleLineEditBox-Controls resp. its native TextBox-representations.
+
+As a result basically a nested tree of controls has been 'rendered' to the screen:
+
+MainView --|
+           |--- GreetingTranslatorApp-Panel --|
+                                              |--- GreetingTranslatorOverview-Panel--|
+                                                                                     |--- SingleLineEditBox-Control 1
+                                                                                     |--- SingleLineEditBox-Control 2  
+                                                                                     |--- SingleLineEditBox-Control 3
+            
+
+GreetingTranslatorOverviewViewModel comprises a Build() and a kind of corresponding Render()-method to provide the specific controls on the one hand and the other hand the 'domain specific' know-how how to render resp. add native child controls to the panel parent control.
+
+_Info: Unfortunately at the moment there has been a ugly mix of dependencies established to get the spike work: Native Windows Forms references have been set into view model classes resp. objects of type ViewModelBase. This is only for now. Later on - when refactoring takes place - there only will reside custom View and Model references._
+
 
 ***
 
