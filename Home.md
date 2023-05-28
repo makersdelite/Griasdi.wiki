@@ -4,7 +4,7 @@ Guess I had a clown for breakfast the other day when it comes of thinking about 
 
 ***
 
-**As of 2023-05-28 Conceptual: Nice, as a kind of proof of concept an completely different exhibitor app 'OcrEngineApp' has been created and added to the nested rendering tree. Voilà ! Seems to be added properly. Different content fields and a button.**
+**As of 2023-05-28 Conceptual: Nice, as a kind of proof of concept a completely different exhibitor app 'OcrEngineApp' has been created and added to the nested rendering tree. Voilà ! Seems to be added properly. Different content fields and a button.**
 
 ![griasdi-mvv-ui-very-first-spike-tradefair-exhibitor-with-another-exhibitor-booth-concept-20230528-1724](https://github.com/makersdelite/Griasdi/assets/49730186/157c33f2-c13d-4929-b985-19716d0da1cf)
 
