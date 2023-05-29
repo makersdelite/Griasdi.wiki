@@ -6,6 +6,12 @@ Guess I had a clown for breakfast the other day when it comes of thinking about 
 _Links resp. URLs to external resources are marked with (ext.) for external like this link about [MVVM (ext.)](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel). Unfortunately when jumping to an external link this does not open a new browser window or tab page on one's browser. Therefore to get back to this wiki one have to use the back button of the browser._
 ***
 
+**As of 2023-05-29 Conceptual: Introducing a composite style EditBox with label and a button of type 'LabeledSingleLineEditBoxCompositeViewModel' for later use**
+
+![griasdi-mvv-ui-very-first-spike-tradefair-exhibitor-concept-with-editbox-composite-20230529-1859](https://github.com/makersdelite/Griasdi/assets/49730186/b513abc9-b35b-4f35-8ab8-14bc8eb967fb)
+
+***
+
 **As of 2023-05-28 Conceptual: Nice, as a kind of proof of concept a completely different exhibitor app 'OcrEngineApp' has been created and added to the nested rendering tree. Voilà ! Seems to be added properly. Different content fields and a button.**
 
 ![griasdi-mvv-ui-very-first-spike-tradefair-exhibitor-with-another-exhibitor-booth-concept-20230528-1724](https://github.com/makersdelite/Griasdi/assets/49730186/157c33f2-c13d-4929-b985-19716d0da1cf)
