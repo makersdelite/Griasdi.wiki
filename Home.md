@@ -10,6 +10,7 @@ _Links resp. URLs to external resources are marked with (ext.) for external like
 
 ![griasdi-mvv-ui-very-first-spike-tradefair-exhibitor-concept-with-editbox-composite-20230529-1859](https://github.com/makersdelite/Griasdi/assets/49730186/b513abc9-b35b-4f35-8ab8-14bc8eb967fb)
 
+
 ***
 
 **As of 2023-05-28 Conceptual: Nice, as a kind of proof of concept a completely different exhibitor app 'OcrEngineApp' has been created and added to the nested rendering tree. Voilà ! Seems to be added properly. Different content fields and a button.**
