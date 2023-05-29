@@ -1,5 +1,8 @@
 Welcome to the Griasdi wiki!
 
+***
+What is Griasdi-MVVM all about? It is an experiment about developing an another MVVM approach based on Windows Forms from scratch to basically enable large Windows desktop resp. hybrid apps. 
+***
 Guess I had a clown for breakfast the other day when it comes of thinking about the repo resp. application name. Griasdi - "Griass Di" - derives from "Grüsse Dich" literally a translation for "greet you" - and is derived from bavarian german tongue for "hello", "hi". Therefore I do strongly hope that everyone recognizes this repo project as an educational prototyping project. GriasdiWinFormApp and related stuff is not for production at all. It is more a nice playground for some experiments. By the way: Visual Studio 2022 community edition has been used to create the app at the first place for development and pushing the stuff towards github. This is all private and non-commercial. All mentioned brand resp. product names are the property of the respective brand and product name owners and are only used for a more concise communication of ideas.
 
 ***
