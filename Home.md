@@ -17,7 +17,7 @@ _Links resp. URLs to external resources are marked with (ext.) for external like
 Not implemented yet. No ideas, no conceptuals about models so far. Except a vague idea of using [DTO's (ext.)](https://en.wikipedia.org/wiki/Data_transfer_object) (=**D**ata **T**ransfer **O**bject) with some methods, therefore a kind a [POCO (ext.)](https://en.wikipedia.org/wiki/Plain_old_CLR_object) (=**P**lain **O**ld **CLR** **O**bject) but also tending to become [anemic (ext.)] pure data models (https://en.wikipedia.org/wiki/Anemic_domain_model) accepting to employ a kind of an anti-pattern approach.
 
 **View**
-Some primitives and one single composite view has been implemented so far. Distinction is made between Windows Forms as 'native views' resp. 'native view controls' and custom views that simply store a native view or control as a reference in a member variable
+Some primitives and one single composite view has been implemented so far. Distinction is made between Windows Forms as 'native views' resp. 'native view controls' and custom views that simply store a native view or control as a reference in a member variable.
 
 **ViewModel**
 At the moment the most 'noisy' part of the evolving mvvm - approach however also the most messy area of all. A real virtual construction site. Therefore refactoring on a daily basis takes place. Personally I'm tending to replace or add internally the wording Model of ViewModel with Management - ViewManagement or ViewModelManagement (MV2MV), because of it's main purpose I detected so far: managing complexity of a large UI/UX based app. 
