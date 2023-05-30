@@ -98,9 +98,9 @@ namespace Griasdi.Helpers.ProcessHelpers
 ```
 
 Upcoming ideas regarding this view model:
-- open a web page within application using the new WebView2 - control that I'm considering as a kind of successor of the beloved class WebBrowser control that is based on IE technologie. WebView2 is a Edge resp. Chromium based WebBrowser control that provides an asynchrounous JavaScript driven programming model. So, one have to know some basic JavaScript to cooperate with this new control but it is really worth it.
+- open a web page within application using the new WebView2 - control that I'm considering as a kind of successor of the beloved classic WebBrowser control that is based on IE technologie. WebView2 is an Edge resp. Chromium technology based WebBrowser control that provides an asynchronous JavaScript driven programming model. So, one have to know some basic JavaScript to cooperate with this new control but it is really worth it.
 
-- I'm still missing a notification or messaging system foundation to communicate over and with. Kind a pub/sub - system because I really want to get rid of discrete event programming like `this.Button.ViewModelClicked ` - event. My basic idea is from an implementers view simply to connect to a common notification infrastructur like this broadcast-ish async pseudo code:
+- I'm still missing a notification or messaging system foundation to communicate over and with. Kind a pub/sub - system because I really want to get rid of discrete event programming like `this.Button.ViewModelClicked ` - event. My basic idea is from an implementers view simply to connect to a common notification infrastructure like this broadcast-ish async pseudo code:
 
 ```
 public class FooIntercommReceiverA:AnyIncommEnabledBaseClass
