@@ -31,7 +31,7 @@ HAVE FUN.
 
 ![griasdi-mvv-ui-very-first-spike-tradefair-exhibitor-concept-with-web-url-box-open-url-composite-20230530-0833](https://github.com/makersdelite/Griasdi/assets/49730186/167243b1-05d5-4625-abb5-5289e7117ae6)
 
-Within corresponding event handler `Button_ViewModelClicked()` one have simply replace the existing handler using an appropriate process helper to fire-up edge browser for showing the URL using code like this:
+Within corresponding event handler `Button_ViewModelClicked()` one have simply replaced the existing handler using an appropriate process helper to fire-up Edge web browser for showing the URL using code like this:
 
 ```
 namespace Griasdi.Mvvms.ViewModels.Edits.COMPOSITES
