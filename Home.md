@@ -14,7 +14,7 @@ _Links resp. URLs to external resources are marked with (ext.) for external like
 **Overview**
 
 **Model**
-Not implemented yet. No ideas, no conceptuals about models so far. Except a vague idea of a DTO (=**D**ata **T**ransfer **O**bject) with methods, therefore a kind a POCO (=**P**lain **O**ld **C**Sharp **O**bject) but also tending to be [anemic](https://en.wikipedia.org/wiki/Anemic_domain_model) accepting an anti-pattern approach.
+Not implemented yet. No ideas, no conceptuals about models so far. Except a vague idea of using DTO's (=**D**ata **T**ransfer **O**bject) with some methods, therefore a kind a [POCO (ext.)](https://en.wikipedia.org/wiki/Plain_old_CLR_object) (=**P**lain **O**ld **CLR** **O**bject) but also tending to be [anemic (ext.)](https://en.wikipedia.org/wiki/Anemic_domain_model) accepting an anti-pattern approach.
 
 **View**
 Some primitives and one single composite view has been implemented so far. Distinction is made between Windows Forms 'native views' resp. 'native view controls' and custom views that simply take native view (controls) as a reference in a member variable
