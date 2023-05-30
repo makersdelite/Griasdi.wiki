@@ -299,6 +299,12 @@ namespace Griasdi.Mvvms.ViewModels.Edits.COMPOSITES
 
 ```
 
+Three main parts could be identified: 
+
+1. Properties section to register member variables Label, EditBox, Button
+2. Build-Method to 'register' all parts in proper order and set some attributes
+3. Render()-method that implements the specific 'know-how' about 'drawing' the subsequent and nested control set to the screen. Of course simply adding native view controls like panels, buttons, TextBoxs to the controls collection of its parent host controls. Render()-method then will be executed by Griasdi-MVVM when it is time to do so.
+
 ***
 
 **As of 2023-05-28 Conceptual: Nice, as a kind of proof of concept a completely different exhibitor app 'OcrEngineApp' has been created and added to the nested rendering tree. Voilà ! Seems to be added properly. Different content fields and a button.**
