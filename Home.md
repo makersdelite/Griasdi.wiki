@@ -11,7 +11,7 @@ _Links resp. URLs to external resources are marked with (ext.) for external like
 **Possible added value so far**: Learning how to structure a 'large' or 'larger' Windows desktop project based on classic .NET Windows Forms UX technology and C# using MVVM - UI Pattern by means of creating tons of separate Visual Studio projects within a solution e.g. establishing very common library projects (.dlls) like `Griasdi.Commons` or `Griasdi.Helpers.StringHelpers` that could provide value in 'derived' or 'specialized' Visual Studio projects that use these common libraries avoiding the annoying 'circular reference' issue. `Griasdi.Commons` for example hosts the very base class `GriasdiBase` that is used every where in the solution and therefore should guarantee a smooth integration of current and future simple up to complex ideas and concepts and its implementations.
  
 ***
-**Overview**
+**Overview Griasdi-MVVM**
 
 **Model**
 Not implemented yet. No ideas, no conceptuals about models so far. Except a vague idea of using [DTO's (ext.)](https://en.wikipedia.org/wiki/Data_transfer_object) (=**D**ata **T**ransfer **O**bject) with some methods, therefore a kind a [POCO (ext.)](https://en.wikipedia.org/wiki/Plain_old_CLR_object) (=**P**lain **O**ld **CLR** **O**bject) but also tending to be [anemic (ext.)](https://en.wikipedia.org/wiki/Anemic_domain_model) accepting to employ a kind of an anti-pattern approach.
