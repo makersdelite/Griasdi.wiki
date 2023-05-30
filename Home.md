@@ -103,8 +103,16 @@ Upcoming ideas regarding this view model:
 - I'm still missing a notification or messaging system foundation to communicate over and with. Kind a pub/sub - system because I really want to get rid of discrete event programming like `this.Button.ViewModelClicked ` - event. My basic idea is from an implementers view simply to connect to a common notification infrastructur like this broadcast-ish async pseudo code:
 
 ```
-Griasdi.Intercomm.NotificationReceived += NotificationReceived;
+public class FooIntercommReceiverA:AnyIncommEnabledBaseClass
+{
 
+public Foo()
+{
+   this.Intercomm.Receiver.Uid = "A9303X9393XABXAEAD3930";
+   Griasdi.Intercomm.NotificationReceived += NotificationReceived;
+}
+
+#region event handler to get properly informed
 public async Task<bool> NotificationReceived(GriasdiNotification notification)
 {
 if(notification.Receiver.Uid == this.Intercomm.Participant.Uid) 'e.g. "A9303X9393XABXAEAD3930"
@@ -118,8 +126,12 @@ if(notification.Receiver.Uid == this.Intercomm.Participant.Uid) 'e.g. "A9303X939
     }
 }
 }
-
+#endregion
+}
 ```
+
+Todo: I've to figure out some appropriate messaging / notification frameworks that could do the job.
+
 
 ***
 
