@@ -27,6 +27,50 @@ At the moment the most 'noisy' part of the evolving mvvm - approach however also
 HAVE FUN.
 ***
 
+**As of 2023-05-30 Conceptual: Ok, next step was obvious: open the given URL by simply using Process.Start Edge browser**
+
+![griasdi-mvv-ui-very-first-spike-tradefair-exhibitor-concept-with-web-url-box-open-url-composite-20230530-0833](https://github.com/makersdelite/Griasdi/assets/49730186/167243b1-05d5-4625-abb5-5289e7117ae6)
+
+By the way: Process.Start has been encapsulated in a brand new helper class 'ProcessHelper' that resides in a completely separate VisualStudio project resp. library / assembly and is therefore reusable everywhere in the solution. Simple add a project reference to it and one is ready to go.
+
+```
+namespace Griasdi.Helpers.ProcessHelpers
+{
+    public static class ProcessHelper
+    {
+        public static void OpenUrlWithEdgeBrowser(string url)
+        {
+            //https://stackoverflow.com/questions/71660608/open-edge-in-a-new-process-and-kill-it-again
+            #region method exit strategy
+            if (url == null)
+            {
+                return;
+            }
+            if (url != null && url.Trim().Length == 0)
+            {
+                return;
+            }
+            #endregion
+            try
+            {
+                Process p = new Process();
+                var argumentsPattern = @"--new-window ###url###";
+                var argumentsFinal = argumentsPattern.Replace("###url###", url);
+                p.StartInfo.FileName = @"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe";
+                p.StartInfo.Arguments = argumentsFinal;
+                p.Start();
+            }
+            catch (Exception ex)
+            {
+                //Todo: appropriate exception handling
+            }
+        }
+    }
+}
+```
+
+
+
 **As of 2023-05-30 Conceptual: A very quick proof of concept based on SingleLineEditBoxCompositeViewModel' that has been introduced yesterday as a more complex composite view model. Is it possibile to derive a specialized class 'LabeledWebUrlBoxViewModel' that is capable to intercept a button click on 'GO' button and later fire-up a browser showing the given url ?**
 
 ![griasdi-mvv-ui-very-first-spike-tradefair-exhibitor-concept-with-web-url-box-composite-20230530-0753](https://github.com/makersdelite/Griasdi/assets/49730186/d7e57b47-7911-4eb0-956a-fdab534a9ad5)
