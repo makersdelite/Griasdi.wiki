@@ -31,7 +31,7 @@ HAVE FUN.
 
 ![griasdi-mvv-ui-very-first-spike-tradefair-exhibitor-concept-with-web-url-box-composite-20230530-0753](https://github.com/makersdelite/Griasdi/assets/49730186/d7e57b47-7911-4eb0-956a-fdab534a9ad5)
 
-Result so far: just a no-brainer. Simple derive from SingleLineEditBoxCompositeViewModel to enjoy basic functionality, hook up to view model clicked event resp. button clicked event and provide the new class resp. object to the factory builder. Dead easy. 5 minutes. Not so bad.
+Result so far: just a no-brainer. Simple derive from SingleLineEditBoxCompositeViewModel to enjoy basic functionality, hook up to view model clicked event resp. button clicked event and provide the new class resp. object to the factory builder. Dead easy. 5 minutes. Not so bad. Ok, one longer part was necessary because of lacking GetValue() - method that was not implemented yet throug all relevant base classes up-stream from native WindowsForms **TextBox.Text** property to the consuming **SingleTextBoxViewModel.GetValue()** method.
 
 ```
 namespace Griasdi.Mvvms.ViewModels.Edits.COMPOSITES
