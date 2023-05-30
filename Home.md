@@ -23,6 +23,39 @@ Some primitives and one single composite view has been implemented so far. Disti
 At the moment the most 'noisy' part of the evolving mvvm - approach however also the most messy area of all. A real virtual construction site. Therefore refactoring on a daily basis takes place. Personally I'm tending to replace or add internally the wording Model of ViewModel with Management - ViewManagement or ViewModelManagement (MV2MV), because of it's main purpose I detected so far: managing complexity of a large UI/UX based app. 
 ***
 
+***
+HAVE FUN.
+***
+
+**As of 2023-05-30 Conceptual: A very quick proof of concept based on SingleLineEditBoxCompositeViewModel' that has been introduced yesterday as more complex composite view model. Is it possibile to derive a specialized class 'LabeledWebUrlBoxViewModel' that is capable to intercept a button click on 'GO' button and later fire-up a browser showing the given url**
+
+![griasdi-mvv-ui-very-first-spike-tradefair-exhibitor-concept-with-web-url-box-composite-20230530-0753](https://github.com/makersdelite/Griasdi/assets/49730186/d7e57b47-7911-4eb0-956a-fdab534a9ad5)
+
+Result so far: just a no-brainer. Simple derive from SingleLineEditBoxCompositeViewModel to enjoy basic functionality, hook up to view model clicked event resp. button clicked event and provide the new class resp. object to the factory builder. Dead easy. 5 minutes. Not so bad.
+
+```
+namespace Griasdi.Mvvms.ViewModels.Edits.COMPOSITES
+{
+    public class LabeledWebUrlBoxViewModel: LabeledSingleLineEditBoxCompositeViewModel
+    {
+        public LabeledWebUrlBoxViewModel()
+        {
+        }
+        public override void Build()
+        {
+            base.Build();
+            this.Button.SetValue("Go");
+            this.Button.ViewModelClicked += this.Button_ViewModelClicked;
+
+        }
+        private void Button_ViewModelClicked(object sender, GriasdiEventArgs e)
+        {
+            MessageBox.Show(this.EditBox.GetValue());
+        }
+    }
+}
+```
+
 **As of 2023-05-29 Conceptual: Introducing a composite style EditBox with label and a button of type 'LabeledSingleLineEditBoxCompositeViewModel' for later use**
 
 ![griasdi-mvv-ui-very-first-spike-tradefair-exhibitor-concept-with-editbox-composite-20230529-1859](https://github.com/makersdelite/Griasdi/assets/49730186/b513abc9-b35b-4f35-8ab8-14bc8eb967fb)
