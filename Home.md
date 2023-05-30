@@ -108,13 +108,14 @@ public class FooIntercommReceiverA:AnyIncommEnabledBaseClass
 
 public FooIntercommReceiverA()
 {
-   this.Intercomm.Receiver.Uid = "A9303X9393XABXAEAD3930";
+   this.Intercomm.Participant.Uid = "A9303X9393XABXAEAD3930";
    Griasdi.Intercomm.NotificationReceived += NotificationReceived;
 }
 
 #region event handler to get properly informed
 public async Task<bool> NotificationReceived(GriasdiNotification notification)
 {
+bool retVal = false;
 if(notification.Receiver.Uid == this.Intercomm.Participant.Uid) 'e.g. "A9303X9393XABXAEAD3930"
 {
     //do all the stuff
@@ -127,6 +128,7 @@ if(notification.Receiver.Uid == this.Intercomm.Participant.Uid) 'e.g. "A9303X939
 }
 }
 #endregion
+return retVal;
 }
 ```
 
@@ -235,6 +237,12 @@ step 2: Add a new switch case to the Get-method() using e.g. 'LABELED-WEB-URL-BO
         }
 ```
 
+Consuming part within sample 'demo' app 'GreetingTranslatorApp' in class GreetingTranslatorOverviewViewModel is simple as this:
+
+```
+ var webBox0 = ViewModelFactory.GetWebUrlBox("WEB-URL-WIKI-ENGLISH-LANGUAGE", "Wikipedia about english language", "https://en.wikipedia.org/wiki/English_language");
+ vmInfoPart.Add(webBox0);
+```
 
 ***
 
