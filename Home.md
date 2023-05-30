@@ -9,6 +9,19 @@ Guess I had a clown for breakfast the other day when it comes of thinking about 
 _Links resp. URLs to external resources are marked with (ext.) for external like this link about [MVVM (ext.)](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel). Unfortunately when jumping to an external link this does not open a new browser window or tab page on one's browser. Therefore to get back to this wiki one have to use the back button of the browser._
 ***
 
+***
+**Overview**
+
+**Model**
+Not implemented yet. No ideas, no conceptuals about models so far.
+
+**View**
+Some primitives and one single composite view has been implemented so far. Distinction is made between Windows Forms 'native views' resp. 'native view controls' and custom views that simply take native view (controls) as a reference in a member variable
+
+**ViewModel**
+At the moment the most 'noisy' part of the evolving mvvm - approach however also the most messy area of all. A real virtual construction site. Therefore refactoring on a daily basis takes place. 
+***
+
 **As of 2023-05-29 Conceptual: Introducing a composite style EditBox with label and a button of type 'LabeledSingleLineEditBoxCompositeViewModel' for later use**
 
 ![griasdi-mvv-ui-very-first-spike-tradefair-exhibitor-concept-with-editbox-composite-20230529-1859](https://github.com/makersdelite/Griasdi/assets/49730186/b513abc9-b35b-4f35-8ab8-14bc8eb967fb)
