@@ -26,7 +26,7 @@ At the moment the most 'noisy' part of the evolving mvvm - approach however also
 ***
 HAVE FUN.
 ***
-
+***
 **As of 2023-05-30 Conceptual: Ok, next step was obvious: open the given URL by simply using Process.Start Edge browser**
 
 ![griasdi-mvv-ui-very-first-spike-tradefair-exhibitor-concept-with-web-url-box-open-url-composite-20230530-0833](https://github.com/makersdelite/Griasdi/assets/49730186/167243b1-05d5-4625-abb5-5289e7117ae6)
