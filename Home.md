@@ -8,7 +8,7 @@ Guess I had a clown for breakfast the other day when it comes of thinking about 
 ***
 _Links resp. URLs to external resources are marked with (ext.) for external like this link about [MVVM (ext.)](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel). Unfortunately when jumping to an external link this does not open a new browser window or tab page on one's browser. Therefore to get back to this wiki one have to use the back button of the browser._
 ***
-**Possible added value so far**: learning how to structure a 'large' or 'larger' project by means of creating a lot of separate Visual Studio projects within on solution e.g. establishing very common library projects (.dlls) like Griasdi.Commons or Griasdi.Helpers.StringHelpers that could provide value in 'derived' or 'specialized' Visual Studio projects that use these commons avoiding the annoying 'circular reference' issue. 
+**Possible added value so far**: learning how to structure a 'large' or 'larger' Windows desktop project based on .NET Windows Forms techology and C# by means of creating a lot of separate Visual Studio projects within on solution e.g. establishing very common library projects (.dlls) like Griasdi.Commons or Griasdi.Helpers.StringHelpers that could provide value in 'derived' or 'specialized' Visual Studio projects that use these commons avoiding the annoying 'circular reference' issue. 
 ***
 **Overview**
 
