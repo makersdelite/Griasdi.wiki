@@ -56,6 +56,79 @@ namespace Griasdi.Mvvms.ViewModels.Edits.COMPOSITES
 }
 ```
 
+'Register' the brand new WebUrlBox within Factory builder `ViewModelFactory` in a two-step approach like this:
+
+step 1: Add a wrapper method to hide complexity for implementer
+
+```
+public static EditBoxViewModel GetWebUrlBox(string name, string caption, string value)
+        {
+            EditBoxViewModel retVal = null;
+            #region method exit strategy
+            if (name == null)
+            {
+                return retVal;
+            }
+            if (name.Trim().Length == 0)
+            {
+                return retVal;
+            }
+            #endregion
+            var vm = ViewModelFactory.Get("LABELED-WEB-URL-BOX") as EditBoxViewModel;
+            vm.Name = name.Trim().ToUpper();
+            vm.SetCaption(caption);
+            vm.SetValue(value);
+            retVal = vm;
+            return retVal;
+        }
+```
+
+step 2: Add a new switch case to the Get-method() using e.g. 'LABELED-WEB-URL-BOX' as lookup key name:
+
+```
+ public static ViewModelBase Get(string name)
+        {
+            ViewModelBase retVal = null;
+            #region method exit strategy
+            if (name == null)
+            {
+                return retVal;
+            }
+            if(name.Length == 0)
+            {
+                return retVal;
+            }
+            #endregion
+            var nameRefined = name.Trim().ToUpper();
+            switch (nameRefined)
+            {
+                case "SINGLE-LINE-EDIT-BOX":
+                    retVal = new SingleLineEditBoxViewModel();
+                    break;
+                case "MULTI-LINE-EDIT-BOX":
+                    retVal = new MultiLineEditBoxViewModel();
+                    break;
+                case "STANDARD-BUTTON":
+                    retVal = new StandardButtonViewModel();
+                    break;
+                case "LABELED-DEEP-SINGLE-LINE-EDIT-BOX":
+                    retVal = new LabeledSingleLineEditBoxCompositeViewModel();
+                    break;
+                case "LABELED-WEB-URL-BOX":
+                    retVal = new LabeledWebUrlBoxViewModel();
+                    break;
+
+                default:
+                    break;
+            }
+            retVal.Build();
+            return retVal;
+        }
+```
+
+
+***
+
 **As of 2023-05-29 Conceptual: Introducing a composite style EditBox with label and a button of type 'LabeledSingleLineEditBoxCompositeViewModel' for later use**
 
 ![griasdi-mvv-ui-very-first-spike-tradefair-exhibitor-concept-with-editbox-composite-20230529-1859](https://github.com/makersdelite/Griasdi/assets/49730186/b513abc9-b35b-4f35-8ab8-14bc8eb967fb)
