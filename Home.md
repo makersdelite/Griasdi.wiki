@@ -237,7 +237,7 @@ step 2: Add a new switch case to the Get-method() using e.g. 'LABELED-WEB-URL-BO
         }
 ```
 
-Consuming part within sample 'demo' app 'GreetingTranslatorApp' in class GreetingTranslatorOverviewViewModel is simple as this:
+Consuming part within sample 'demo' app 'GreetingTranslatorApp' in class [GreetingTranslatorOverviewViewModel](https://github.com/makersdelite/Griasdi/blob/05c94934e92cf410ad0d8b33f3c46d53eb2d00c3/PLAYGROUNDS/TRADEFAIRS/APPS/Griasdi.Apps.GreetingTranslatorApps/MVVMS/VIEWMODELS/GreetingTranslatorOverviewViewModel.cs) is simple as this:
 
 ```
  var webBox0 = ViewModelFactory.GetWebUrlBox("WEB-URL-WIKI-ENGLISH-LANGUAGE", "Wikipedia about english language", "https://en.wikipedia.org/wiki/English_language");
