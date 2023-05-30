@@ -27,7 +27,7 @@ At the moment the most 'noisy' part of the evolving mvvm - approach however also
 HAVE FUN.
 ***
 
-**As of 2023-05-30 Conceptual: A very quick proof of concept based on SingleLineEditBoxCompositeViewModel' that has been introduced yesterday as more complex composite view model. Is it possibile to derive a specialized class 'LabeledWebUrlBoxViewModel' that is capable to intercept a button click on 'GO' button and later fire-up a browser showing the given url**
+**As of 2023-05-30 Conceptual: A very quick proof of concept based on SingleLineEditBoxCompositeViewModel' that has been introduced yesterday as a more complex composite view model. Is it possibile to derive a specialized class 'LabeledWebUrlBoxViewModel' that is capable to intercept a button click on 'GO' button and later fire-up a browser showing the given url ?**
 
 ![griasdi-mvv-ui-very-first-spike-tradefair-exhibitor-concept-with-web-url-box-composite-20230530-0753](https://github.com/makersdelite/Griasdi/assets/49730186/d7e57b47-7911-4eb0-956a-fdab534a9ad5)
 
