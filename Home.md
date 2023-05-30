@@ -53,7 +53,7 @@ namespace Griasdi.Mvvms.ViewModels.Edits.COMPOSITES
         private void Button_ViewModelClicked(object sender, GriasdiEventArgs e)
         {
             var url = this.EditBox.GetValue();
-            **ProcessHelper.OpenUrlWithEdgeBrowser(url);**
+            ProcessHelper.OpenUrlWithEdgeBrowser(url);
         }
     }
 }
