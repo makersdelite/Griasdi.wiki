@@ -106,7 +106,7 @@ Upcoming ideas regarding this view model:
 public class FooIntercommReceiverA:AnyIncommEnabledBaseClass
 {
 
-public Foo()
+public FooIntercommReceiverA()
 {
    this.Intercomm.Receiver.Uid = "A9303X9393XABXAEAD3930";
    Griasdi.Intercomm.NotificationReceived += NotificationReceived;
