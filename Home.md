@@ -97,6 +97,7 @@ namespace Griasdi.Helpers.ProcessHelpers
 }
 ```
 
+***
 
 
 **As of 2023-05-30 Conceptual: A very quick proof of concept based on SingleLineEditBoxCompositeViewModel' that has been introduced yesterday as a more complex composite view model. Is it possibile to derive a specialized class 'LabeledWebUrlBoxViewModel' that is capable to intercept a button click on 'GO' button and later fire-up a browser showing the given url ?**
