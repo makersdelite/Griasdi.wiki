@@ -20,7 +20,7 @@ Not implemented yet. No ideas, no conceptuals about models so far. Except a vagu
 Some primitives and one single composite view has been implemented so far. Distinction is made between Windows Forms 'native views' resp. 'native view controls' and custom views that simply take native view (controls) as a reference in a member variable
 
 **ViewModel**
-At the moment the most 'noisy' part of the evolving mvvm - approach however also the most messy area of all. A real virtual construction site. Therefore refactoring on a daily basis takes place. Personally I'm tending to replace the wording Model of ViewModel with Management because of it's main purpose I detected so far: managing complexity of a large UI/UX based app.
+At the moment the most 'noisy' part of the evolving mvvm - approach however also the most messy area of all. A real virtual construction site. Therefore refactoring on a daily basis takes place. Personally I'm tending to replace or add internally the wording Model of ViewModel with Management - ViewManagement or ViewModelManagement (MV2MV), because of it's main purpose I detected so far: managing complexity of a large UI/UX based app. 
 ***
 
 **As of 2023-05-29 Conceptual: Introducing a composite style EditBox with label and a button of type 'LabeledSingleLineEditBoxCompositeViewModel' for later use**
