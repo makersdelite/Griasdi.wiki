@@ -31,6 +31,34 @@ HAVE FUN.
 
 ![griasdi-mvv-ui-very-first-spike-tradefair-exhibitor-concept-with-web-url-box-open-url-composite-20230530-0833](https://github.com/makersdelite/Griasdi/assets/49730186/167243b1-05d5-4625-abb5-5289e7117ae6)
 
+Within corresponding event handler one have simply replace the existing handler code like this:
+
+```
+namespace Griasdi.Mvvms.ViewModels.Edits.COMPOSITES
+{
+    public class LabeledWebUrlBoxViewModel: LabeledSingleLineEditBoxCompositeViewModel
+    {
+        public LabeledWebUrlBoxViewModel()
+        {
+        }
+
+        public override void Build()
+        {
+            base.Build();
+            this.Button.SetValue("Go");
+            this.Button.ViewModelClicked += this.Button_ViewModelClicked;
+
+        }
+
+        private void Button_ViewModelClicked(object sender, GriasdiEventArgs e)
+        {
+            var url = this.EditBox.GetValue();
+            **ProcessHelper.OpenUrlWithEdgeBrowser(url);**
+        }
+    }
+}
+```
+
 By the way: Process.Start has been encapsulated in a brand new helper class 'ProcessHelper' that resides in a completely separate VisualStudio project resp. library / assembly and is therefore reusable everywhere in the solution. Simple add a project reference to it and one is ready to go.
 
 ```
